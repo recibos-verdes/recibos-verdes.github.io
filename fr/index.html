@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculateur d’impôts pour indépendants au Portugal 2026 (recibos verdes)</title>
+<meta name="description" content="Calculateur gratuit : combien vous payez de Sécurité sociale et d’IRS comme indépendant (recibos verdes) au Portugal en 2026, avec les nouveaux taux d’IRS de novembre 2026.">
+<link rel="canonical" href="https://recibos-verdes.github.io/fr/">
+<link rel="alternate" hreflang="en" href="https://recibos-verdes.github.io/">
+<link rel="alternate" hreflang="pt-BR" href="https://recibos-verdes.github.io/pt/">
+<link rel="alternate" hreflang="es" href="https://recibos-verdes.github.io/es/">
+<link rel="alternate" hreflang="fr" href="https://recibos-verdes.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://recibos-verdes.github.io/de/">
+<meta property="og:title" content="Calculateur d’impôts pour indépendants au Portugal 2026 (recibos verdes)">
+<meta property="og:description" content="Calculateur gratuit : combien vous payez de Sécurité sociale et d’IRS comme indépendant (recibos verdes) au Portugal en 2026, avec les nouveaux taux d’IRS de novembre 2026.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e2a54'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23f4be28' font-family='Arial' font-weight='700'%3E%E2%82%AC%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#f6f1e6;--card:#fff;--ink:#14213a;--muted:#55607a;--navy:#0e2a54;--blue:#1c56a0;--yel:#f4be28;--line:#d9d2c3;--ok:#1f7a4d;--warn:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1628;--card:#13233d;--ink:#e9eef7;--muted:#a8b4c9;--navy:#cfe0ff;--blue:#7fb0f5;--line:#2a3d5c;--ok:#5fd39a;--warn:#f4be28}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.band{height:56px;background:repeating-linear-gradient(45deg,#1c56a0 0 10px,#f6f1e6 10px 20px);border-bottom:5px solid var(--yel)}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.top{display:flex;justify-content:flex-end;font-size:14px}.top a{color:var(--blue)}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:12px 0 10px;color:var(--navy)}
+.lead{color:var(--muted);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
+label{display:block;font-weight:600;margin:0 0 6px}
+input[type=number]{width:100%;font-size:22px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+.opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.opt input{margin-top:4px}
+fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (max-width:520px){.grid{grid-template-columns:1fr}}
+.k{background:var(--bg);border-radius:12px;padding:14px}.k .l{font-size:13px;color:var(--muted)}.k .v{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}.k .s{font-size:13px;color:var(--muted)}
+.k.hi{background:var(--navy);color:#fff}.k.hi .l,.k.hi .s{color:#d4def0}
+@media (prefers-color-scheme:dark){.k.hi{background:#f4be28;color:#0b1628}.k.hi .l,.k.hi .s{color:#2b2b2b}}
+.note{margin:12px 0 0;padding:10px 12px;border-left:4px solid var(--yel);background:var(--bg);border-radius:6px;font-size:14px}
+.book{border:2px solid var(--yel)}.book h2{margin:0 0 6px;font-size:20px;color:var(--navy)}
+.card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<main>
+<div class="top"><a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt-BR">Português</a> · <a href="../es/" hreflang="es">Español</a> · <b>Français</b> · <a href="../de/" hreflang="de">Deutsch</a></div>
+<h1>Combien d’impôts je paie comme indépendant au Portugal ?</h1>
+<p class="lead">Recibos verdes, règles 2026, y compris les nouveaux taux d’IRS approuvés en novembre 2026. Indiquez ce que vous facturez par an et voyez la Sécurité sociale, l’IRS et combien mettre de côté.</p>
+
+<section class="card">
+<label for="gross">Ce que vous facturez par an (€)</label>
+<input id="gross" type="number" min="0" step="100" value="24000" inputmode="decimal">
+<fieldset><legend>Votre activité</legend>
+<label class="opt"><input type="radio" name="act" value="0.75" checked> <span>Activités professionnelles de la liste de l’article 151 (design, informatique, conseil, traduction…) — coefficient 0,75</span></label>
+<label class="opt"><input type="radio" name="act" value="0.35"> <span>Autres services — coefficient 0,35</span></label>
+</fieldset>
+<label class="opt"><input id="first" type="checkbox"> <span>Je suis dans mes 12 premiers mois (pas encore de Sécurité sociale)</span></label>
+<label class="opt"><input id="exp" type="checkbox" checked> <span>Je classerai mes factures professionnelles dans e-fatura (couvre la règle des 15 %)</span></label>
+</section>
+
+<section class="card" aria-live="polite">
+<div class="grid">
+<div class="k"><div class="l">Sécurité sociale</div><div class="v" id="ss"></div><div class="s" id="ssm"></div></div>
+<div class="k"><div class="l">IRS (avant déductions personnelles)</div><div class="v" id="irs"></div><div class="s">par an</div></div>
+<div class="k"><div class="l">Il vous reste</div><div class="v" id="net"></div><div class="s">par an</div></div>
+<div class="k hi"><div class="l">À mettre de côté</div><div class="v" id="pct"></div><div class="s" id="tot"></div></div>
+</div>
+<div id="notes"></div>
+</section>
+
+<section class="card">
+<h2>Guides</h2>
+<ul><li><a href="guides/securite-sociale-2026/">Sécurité sociale des indépendants (2026)</a></li><li><a href="guides/taux-irs-2026/">Taux d’IRS 2026 : le nouveau barème de novembre</a></li><li><a href="guides/franchise-tva-15000/">Franchise de TVA : 15 000 € et le piège des 18 750 €</a></li><li><a href="guides/combien-mettre-de-cote/">Combien mettre de côté sur chaque paiement</a></li></ul>
+</section>
+
+<section class="card book">
+<h2>Vous voulez tout le système expliqué ?</h2>
+<p>Ce calculateur vient du livre <b>Indépendant au Portugal 2026</b> : déclarer votre activité, les recibos verdes pas à pas, les déclarations trimestrielles, les pièges de la TVA, un calendrier mois par mois et trois exemples complets. L’édition française arrive sur Amazon dans les prochains jours ; l’édition anglaise est déjà disponible.</p>
+<a class="btn" href="https://www.amazon.fr/dp/B0GX3217PL" rel="noopener">Voir le livre sur Amazon</a>
+<p style="margin-top:14px"><b>Tableur gratuit :</b> ce calculateur, un suivi des revenus avec alertes TVA (15 000 €/18 750 €), le calendrier des échéances et des listes de contrôle. Excel, Numbers et Google Sheets (en anglais et portugais).</p>
+<a class="btn" href="https://recibos-verdes.github.io/kit/Kit-Recibos-Verdes-2026.zip" download>Télécharger le tableur gratuit</a>
+</section>
+
+<section class="card">
+<h2>Comment c’est calculé</h2>
+<ul><li>Sécurité sociale : 21,4 % de 70 % de vos revenus de services, payée chaque mois ; minimum 20 €, assiette maximale 6 445,56 € par mois (guide officiel 2026). Gratuite les 12 premiers mois.</li><li>IRS : régime simplifié. 75 % (ou 35 %) de ce que vous facturez est imposé, avec les taux 2026 de l’article 68 du Code de l’IRS (décret-loi 212/2026).</li><li>Règle des 15 % (article 31) : si 15 % de votre chiffre d’affaires dépasse 4 587,09 € ou votre Sécurité sociale, la différence est imposée sauf si vous classez des factures professionnelles.</li><li>Non inclus : déductions personnelles (santé, éducation, famille…), qui réduisent votre IRS réel ; IRS Jovem ; TVA ; impôts français ou d’autres pays.</li></ul>
+<p><small>Information générale, et non conseil fiscal. Règles en vigueur en décembre 2026. Vérifiez toujours les sources officielles ou consultez un expert-comptable certifié.</small></p>
+</section>
+</main>
+<script src="../calc.js"></script>
+<script>
+(function(){
+var T={"locale": "fr-FR", "r_ssm": "par mois", "r_year": "par an", "r_of": "de chaque paiement", "vat_exempt": "TVA : sous 15 000 € vous pouvez être exonéré (article 53 du Code de la TVA), si vos clients sont au Portugal et que vous n’exportez pas. Clients à l’étranger : vérifiez avec un comptable.", "vat_next": "TVA : dépasser 15 000 € cette année fait perdre la franchise au 1er janvier de l’année suivante (article 58). Prévoyez vos prix dès maintenant.", "vat_now": "TVA : au-delà de 18 750 € la franchise prend fin immédiatement, dès la facture qui dépasse le seuil (article 58). Parlez à un comptable.", "first_note": "12 premiers mois : pas de cotisations, mais continuez à épargner. Votre premier IRS arrive l’été suivant.", "gap_note": "La règle des 15 % a ajouté {gap} à votre revenu imposable faute de dépenses professionnelles classées.", "high_note": "Au-delà de 80 000 € de revenu imposable, d’autres règles non couvertes par ce calculateur peuvent s’appliquer."};
+var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
+var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
+var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
+function $(i){return document.getElementById(i)}
+function run(){
+ var act=document.querySelector('input[name=act]:checked').value;
+ var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked});
+ $('ss').textContent=fm.format(r.ssYear); $('ssm').textContent=f2.format(r.ssMonthly)+' '+T.r_ssm;
+ $('irs').textContent=fm.format(r.irs); $('net').textContent=fm.format(r.net);
+ $('pct').textContent=pc.format(r.setAside); $('tot').textContent=fm.format(r.total)+' '+T.r_year;
+ var n=[T['vat_'+(r.vat==='exempt'?'exempt':r.vat==='nextyear'?'next':'now')]];
+ if($('first').checked) n.push(T.first_note);
+ if(r.gap>0) n.push(T.gap_note.replace('{gap}',f2.format(r.gap)));
+ if(r.high) n.push(T.high_note);
+ $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
+ var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
+}
+['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});
+document.querySelectorAll('input[name=act]').forEach(function(e){e.addEventListener('change',run)});
+run();
+})();
+</script>
+</body>
+</html>

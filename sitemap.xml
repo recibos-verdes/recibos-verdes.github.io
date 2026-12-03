@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://recibos-verdes.github.io/</loc></url>
 <url><loc>https://recibos-verdes.github.io/pt/</loc></url>
+<url><loc>https://recibos-verdes.github.io/es/</loc></url>
+<url><loc>https://recibos-verdes.github.io/fr/</loc></url>
+<url><loc>https://recibos-verdes.github.io/de/</loc></url>
 <url><loc>https://recibos-verdes.github.io/guides/social-security-2026/</loc></url>
 <url><loc>https://recibos-verdes.github.io/guides/irs-rates-2026/</loc></url>
 <url><loc>https://recibos-verdes.github.io/guides/vat-exemption-15000/</loc></url>
@@ -22,4 +25,16 @@
 <url><loc>https://recibos-verdes.github.io/pt/guias/abrir-atividade/</loc></url>
 <url><loc>https://recibos-verdes.github.io/pt/guias/passar-recibo-verde/</loc></url>
 <url><loc>https://recibos-verdes.github.io/pt/guias/irs-jovem/</loc></url>
+<url><loc>https://recibos-verdes.github.io/es/guias/seguridad-social-2026/</loc></url>
+<url><loc>https://recibos-verdes.github.io/es/guias/tipos-irs-2026/</loc></url>
+<url><loc>https://recibos-verdes.github.io/es/guias/exencion-iva-15000/</loc></url>
+<url><loc>https://recibos-verdes.github.io/es/guias/cuanto-apartar/</loc></url>
+<url><loc>https://recibos-verdes.github.io/fr/guides/securite-sociale-2026/</loc></url>
+<url><loc>https://recibos-verdes.github.io/fr/guides/taux-irs-2026/</loc></url>
+<url><loc>https://recibos-verdes.github.io/fr/guides/franchise-tva-15000/</loc></url>
+<url><loc>https://recibos-verdes.github.io/fr/guides/combien-mettre-de-cote/</loc></url>
+<url><loc>https://recibos-verdes.github.io/de/ratgeber/sozialversicherung-2026/</loc></url>
+<url><loc>https://recibos-verdes.github.io/de/ratgeber/irs-saetze-2026/</loc></url>
+<url><loc>https://recibos-verdes.github.io/de/ratgeber/umsatzsteuer-befreiung-15000/</loc></url>
+<url><loc>https://recibos-verdes.github.io/de/ratgeber/wie-viel-zuruecklegen/</loc></url>
 </urlset>
