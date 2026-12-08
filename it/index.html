@@ -7,6 +7,7 @@
 <meta name="description" content="Calcolatore gratuito: quanto paghi di previdenza sociale e IRS come autonomo (recibos verdes, la partita IVA portoghese) in Portogallo nel 2026, con le nuove aliquote IRS di novembre 2026.">
 <link rel="canonical" href="https://recibos-verdes.github.io/it/">
 <link rel="alternate" hreflang="en" href="https://recibos-verdes.github.io/">
+<link rel="alternate" hreflang="x-default" href="https://recibos-verdes.github.io/">
 <link rel="alternate" hreflang="pt-BR" href="https://recibos-verdes.github.io/pt/">
 <link rel="alternate" hreflang="es" href="https://recibos-verdes.github.io/es/">
 <link rel="alternate" hreflang="fr" href="https://recibos-verdes.github.io/fr/">
@@ -69,6 +70,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <div class="k hi"><div class="l">Da mettere da parte</div><div class="v" id="pct"></div><div class="s" id="tot"></div></div>
 </div>
 <div id="notes"></div>
+<p id="offer" class="note" style="margin-top:12px"></p>
 </section>
 
 <section class="card">
@@ -80,9 +82,9 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <h2>Vuoi tutto il sistema spiegato?</h2>
 <p>Questo calcolatore nasce dal libro <b>Partita IVA in Portogallo 2026</b>: aprire l'attività, i recibos verdes passo per passo, le dichiarazioni trimestrali, le trappole dell'IVA, un calendario mese per mese e tre esempi completi. L'edizione italiana arriva su Amazon nei prossimi giorni; l'edizione inglese è già disponibile.</p>
 <a class="btn" href="https://www.amazon.it/dp/B0GX3217PL" rel="noopener">Vedi il libro su Amazon</a>
-<p style="font-size:14px;margin-top:10px">Altri negozi Amazon: <a href="https://www.amazon.es/dp/B0GX3217PL" rel="noopener">amazon.es</a> · <a href="https://www.amazon.com/dp/B0GX3217PL?tag=recibosverdes-20" rel="noopener">amazon.com</a> · <a href="https://www.amazon.de/dp/B0GX3217PL" rel="noopener">amazon.de</a> · <a href="https://www.amazon.fr/dp/B0GX3217PL" rel="noopener">amazon.fr</a> · <a href="https://www.amazon.co.uk/dp/B0GX3217PL" rel="noopener">amazon.co.uk</a> · <a href="https://www.amazon.com.br/dp/B0GX3217PL" rel="noopener">amazon.com.br</a> · <a href="https://www.amazon.nl/dp/B0GX3217PL" rel="noopener">amazon.nl</a></p>
+<p style="font-size:14px;margin-top:10px">Altri negozi Amazon: <a href="https://www.amazon.es/dp/B0GX3217PL" rel="noopener">amazon.es</a> · <a href="https://www.amazon.com/dp/B0GX3217PL?tag=recibosverdes-20" rel="sponsored noopener">amazon.com</a> · <a href="https://www.amazon.de/dp/B0GX3217PL" rel="noopener">amazon.de</a> · <a href="https://www.amazon.fr/dp/B0GX3217PL" rel="noopener">amazon.fr</a> · <a href="https://www.amazon.co.uk/dp/B0GX3217PL" rel="noopener">amazon.co.uk</a> · <a href="https://www.amazon.com.br/dp/B0GX3217PL" rel="noopener">amazon.com.br</a> · <a href="https://www.amazon.nl/dp/B0GX3217PL" rel="noopener">amazon.nl</a></p>
 <p style="margin-top:14px"><b>Foglio di calcolo gratuito:</b> questo calcolatore, un registro delle entrate con avvisi IVA (15.000 €/18.750 €), il calendario delle scadenze e liste di controllo. Excel, Numbers e Google Sheets (in inglese e portoghese).</p>
-<a class="btn" href="https://recibos-verdes.github.io/kit/Kit-Recibos-Verdes-2026.zip" download>Scarica il foglio gratuito</a>
+<a class="btn" href="https://payhip.com/b/Hzfhd" rel="noopener">Scarica il foglio gratuito</a>
 </section>
 
 <section class="card">
@@ -96,7 +98,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="../calc.js"></script>
 <script>
 (function(){
-var T={"locale": "it-IT", "r_ssm": "al mese", "r_year": "all'anno", "r_of": "di ogni pagamento", "vat_exempt": "IVA: sotto i 15.000 € puoi essere esente (articolo 53 del Codice IVA), se i clienti sono in Portogallo e non esporti. Clienti all'estero: verifica con un commercialista.", "vat_next": "IVA: superare i 15.000 € quest'anno significa perdere l'esenzione dal 1° gennaio dell'anno successivo (articolo 58). Pianifica già i prezzi.", "vat_now": "IVA: oltre i 18.750 € l'esenzione finisce subito, dalla fattura che supera il limite (articolo 58). Parla con un commercialista.", "first_note": "Primi 12 mesi: niente contributi, ma continua a risparmiare. La prima IRS arriva l'estate successiva.", "gap_note": "La regola del 15% ha aggiunto {gap} al reddito imponibile perché non ci sono spese professionali classificate.", "high_note": "Oltre 80.000 € di reddito imponibile possono valere altre regole che questo calcolatore non copre.", "min_note": "Redditi bassi: per le attività dell’articolo 151, il minimo di esistenza (articolo 70 del Codice IRS) può ridurre la tua IRS, fino a zero, sotto circa 16.600 € l’anno. L’IRS mostrata qui non lo include."};
+var T={"locale": "it-IT", "r_ssm": "al mese", "r_year": "all'anno", "r_of": "di ogni pagamento", "vat_exempt": "IVA: sotto i 15.000 € puoi essere esente (articolo 53 del Codice IVA), se i clienti sono in Portogallo e non esporti. Clienti all'estero: verifica con un commercialista.", "vat_next": "IVA: superare i 15.000 € quest'anno significa perdere l'esenzione dal 1° gennaio dell'anno successivo (articolo 58). Pianifica già i prezzi.", "vat_now": "IVA: oltre i 18.750 € l'esenzione finisce subito, dalla fattura che supera il limite (articolo 58). Parla con un commercialista.", "first_note": "Primi 12 mesi: niente contributi, ma continua a risparmiare. La prima IRS arriva l'estate successiva.", "gap_note": "La regola del 15% ha aggiunto {gap} al reddito imponibile perché non ci sono spese professionali classificate.", "high_note": "Oltre 80.000 € di reddito imponibile possono valere altre regole che questo calcolatore non copre.", "min_note": "Redditi bassi: per le attività dell’articolo 151, il minimo di esistenza (articolo 70 del Codice IRS) può ridurre la tua IRS, fino a zero, sotto circa 16.600 € l’anno. L’IRS mostrata qui non lo include.", "offer": "Registra ogni pagamento e metti da parte quel %s in automatico: <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>foglio Freelancer Business Toolkit (in inglese), 7 € →</b></a>"};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
@@ -113,6 +115,7 @@ function run(){
  if(r.high) n.push(T.high_note);
  if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
+ $('offer').innerHTML=+$('gross').value>0?T.offer.replace('%s',$('pct').textContent):'';
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }
 ['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});

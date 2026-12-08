@@ -7,6 +7,7 @@
 <meta name="description" content="Calculateur gratuit : combien vous payez de Sécurité sociale et d’IRS comme indépendant (recibos verdes) au Portugal en 2026, avec les nouveaux taux d’IRS de novembre 2026.">
 <link rel="canonical" href="https://recibos-verdes.github.io/fr/">
 <link rel="alternate" hreflang="en" href="https://recibos-verdes.github.io/">
+<link rel="alternate" hreflang="x-default" href="https://recibos-verdes.github.io/">
 <link rel="alternate" hreflang="pt-BR" href="https://recibos-verdes.github.io/pt/">
 <link rel="alternate" hreflang="es" href="https://recibos-verdes.github.io/es/">
 <link rel="alternate" hreflang="fr" href="https://recibos-verdes.github.io/fr/">
@@ -69,6 +70,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <div class="k hi"><div class="l">À mettre de côté</div><div class="v" id="pct"></div><div class="s" id="tot"></div></div>
 </div>
 <div id="notes"></div>
+<p id="offer" class="note" style="margin-top:12px"></p>
 </section>
 
 <section class="card">
@@ -80,9 +82,9 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <h2>Vous voulez tout le système expliqué ?</h2>
 <p>Ce calculateur vient du livre <b>Indépendant au Portugal 2026</b> : déclarer votre activité, les recibos verdes pas à pas, les déclarations trimestrielles, les pièges de la TVA, un calendrier mois par mois et trois exemples complets. L’édition française arrive sur Amazon dans les prochains jours ; l’édition anglaise est déjà disponible.</p>
 <a class="btn" href="https://www.amazon.fr/dp/B0GX3217PL" rel="noopener">Voir le livre sur Amazon</a>
-<p style="font-size:14px;margin-top:10px">Autres boutiques Amazon : <a href="https://www.amazon.es/dp/B0GX3217PL" rel="noopener">amazon.es</a> · <a href="https://www.amazon.com/dp/B0GX3217PL?tag=recibosverdes-20" rel="noopener">amazon.com</a> · <a href="https://www.amazon.de/dp/B0GX3217PL" rel="noopener">amazon.de</a> · <a href="https://www.amazon.co.uk/dp/B0GX3217PL" rel="noopener">amazon.co.uk</a> · <a href="https://www.amazon.com.br/dp/B0GX3217PL" rel="noopener">amazon.com.br</a> · <a href="https://www.amazon.it/dp/B0GX3217PL" rel="noopener">amazon.it</a> · <a href="https://www.amazon.nl/dp/B0GX3217PL" rel="noopener">amazon.nl</a></p>
+<p style="font-size:14px;margin-top:10px">Autres boutiques Amazon : <a href="https://www.amazon.es/dp/B0GX3217PL" rel="noopener">amazon.es</a> · <a href="https://www.amazon.com/dp/B0GX3217PL?tag=recibosverdes-20" rel="sponsored noopener">amazon.com</a> · <a href="https://www.amazon.de/dp/B0GX3217PL" rel="noopener">amazon.de</a> · <a href="https://www.amazon.co.uk/dp/B0GX3217PL" rel="noopener">amazon.co.uk</a> · <a href="https://www.amazon.com.br/dp/B0GX3217PL" rel="noopener">amazon.com.br</a> · <a href="https://www.amazon.it/dp/B0GX3217PL" rel="noopener">amazon.it</a> · <a href="https://www.amazon.nl/dp/B0GX3217PL" rel="noopener">amazon.nl</a></p>
 <p style="margin-top:14px"><b>Tableur gratuit :</b> ce calculateur, un suivi des revenus avec alertes TVA (15 000 €/18 750 €), le calendrier des échéances et des listes de contrôle. Excel, Numbers et Google Sheets (en anglais et portugais).</p>
-<a class="btn" href="https://recibos-verdes.github.io/kit/Kit-Recibos-Verdes-2026.zip" download>Télécharger le tableur gratuit</a>
+<a class="btn" href="https://payhip.com/b/Hzfhd" rel="noopener">Télécharger le tableur gratuit</a>
 </section>
 
 <section class="card">
@@ -96,7 +98,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="../calc.js"></script>
 <script>
 (function(){
-var T={"locale": "fr-FR", "r_ssm": "par mois", "r_year": "par an", "r_of": "de chaque paiement", "vat_exempt": "TVA : sous 15 000 € vous pouvez être exonéré (article 53 du Code de la TVA), si vos clients sont au Portugal et que vous n’exportez pas. Clients à l’étranger : vérifiez avec un comptable.", "vat_next": "TVA : dépasser 15 000 € cette année fait perdre la franchise au 1er janvier de l’année suivante (article 58). Prévoyez vos prix dès maintenant.", "vat_now": "TVA : au-delà de 18 750 € la franchise prend fin immédiatement, dès la facture qui dépasse le seuil (article 58). Parlez à un comptable.", "first_note": "12 premiers mois : pas de cotisations, mais continuez à épargner. Votre premier IRS arrive l’été suivant.", "gap_note": "La règle des 15 % a ajouté {gap} à votre revenu imposable faute de dépenses professionnelles classées.", "high_note": "Au-delà de 80 000 € de revenu imposable, d’autres règles non couvertes par ce calculateur peuvent s’appliquer.", "min_note": "Revenus modestes : pour les activités de l’article 151, le minimum d’existence (article 70 du Code de l’IRS) peut réduire votre IRS, jusqu’à zéro, en dessous d’environ 16 600 € par an. L’IRS affiché ici ne l’inclut pas."};
+var T={"locale": "fr-FR", "r_ssm": "par mois", "r_year": "par an", "r_of": "de chaque paiement", "vat_exempt": "TVA : sous 15 000 € vous pouvez être exonéré (article 53 du Code de la TVA), si vos clients sont au Portugal et que vous n’exportez pas. Clients à l’étranger : vérifiez avec un comptable.", "vat_next": "TVA : dépasser 15 000 € cette année fait perdre la franchise au 1er janvier de l’année suivante (article 58). Prévoyez vos prix dès maintenant.", "vat_now": "TVA : au-delà de 18 750 € la franchise prend fin immédiatement, dès la facture qui dépasse le seuil (article 58). Parlez à un comptable.", "first_note": "12 premiers mois : pas de cotisations, mais continuez à épargner. Votre premier IRS arrive l’été suivant.", "gap_note": "La règle des 15 % a ajouté {gap} à votre revenu imposable faute de dépenses professionnelles classées.", "high_note": "Au-delà de 80 000 € de revenu imposable, d’autres règles non couvertes par ce calculateur peuvent s’appliquer.", "min_note": "Revenus modestes : pour les activités de l’article 151, le minimum d’existence (article 70 du Code de l’IRS) peut réduire votre IRS, jusqu’à zéro, en dessous d’environ 16 600 € par an. L’IRS affiché ici ne l’inclut pas.", "offer": "Suivez chaque paiement et mettez ces %s de côté automatiquement : <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>tableur Freelancer Business Toolkit (en anglais), 7 € →</b></a>"};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
@@ -113,6 +115,7 @@ function run(){
  if(r.high) n.push(T.high_note);
  if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
+ $('offer').innerHTML=+$('gross').value>0?T.offer.replace('%s',$('pct').textContent):'';
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }
 ['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});

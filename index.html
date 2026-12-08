@@ -7,6 +7,7 @@
 <meta name="description" content="Free calculator: how much Social Security and IRS you pay as a freelancer (recibos verdes) in Portugal in 2026, with the new November 2026 IRS rates.">
 <link rel="canonical" href="https://recibos-verdes.github.io/">
 <link rel="alternate" hreflang="en" href="https://recibos-verdes.github.io/">
+<link rel="alternate" hreflang="x-default" href="https://recibos-verdes.github.io/">
 <link rel="alternate" hreflang="pt-BR" href="https://recibos-verdes.github.io/pt/">
 <link rel="alternate" hreflang="es" href="https://recibos-verdes.github.io/es/">
 <link rel="alternate" hreflang="fr" href="https://recibos-verdes.github.io/fr/">
@@ -69,6 +70,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <div class="k hi"><div class="l">Set aside</div><div class="v" id="pct"></div><div class="s" id="tot"></div></div>
 </div>
 <div id="notes"></div>
+<p id="offer" class="note" style="margin-top:12px"></p>
 </section>
 
 <section class="card">
@@ -79,10 +81,10 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <section class="card book">
 <h2>Want the whole system explained?</h2>
 <p>This calculator comes from the book <b>Freelancing in Portugal 2026</b>: opening your activity, recibos verdes step by step, quarterly declarations, the VAT traps, a month-by-month calendar and three worked examples.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0GX3217PL?tag=recibosverdes-20" rel="noopener">See the book on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0GX3217PL?tag=recibosverdes-20" rel="sponsored noopener">See the book on Amazon</a>
 <p style="font-size:14px;margin-top:10px">Other Amazon stores: <a href="https://www.amazon.es/dp/B0GX3217PL" rel="noopener">amazon.es</a> · <a href="https://www.amazon.de/dp/B0GX3217PL" rel="noopener">amazon.de</a> · <a href="https://www.amazon.fr/dp/B0GX3217PL" rel="noopener">amazon.fr</a> · <a href="https://www.amazon.co.uk/dp/B0GX3217PL" rel="noopener">amazon.co.uk</a> · <a href="https://www.amazon.com.br/dp/B0GX3217PL" rel="noopener">amazon.com.br</a> · <a href="https://www.amazon.it/dp/B0GX3217PL" rel="noopener">amazon.it</a> · <a href="https://www.amazon.nl/dp/B0GX3217PL" rel="noopener">amazon.nl</a></p>
 <p style="margin-top:14px"><b>Free spreadsheet:</b> this calculator, an income tracker with €15,000/€18,750 VAT warnings, the deadline calendar and checklists. Excel, Numbers and Google Sheets, English + Português.</p>
-<a class="btn" href="https://recibos-verdes.github.io/kit/Kit-Recibos-Verdes-2026.zip" download>Download the free spreadsheet</a>
+<a class="btn" href="https://payhip.com/b/Hzfhd" rel="noopener">Download the free spreadsheet</a>
 </section>
 
 <section class="card">
@@ -96,7 +98,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="calc.js"></script>
 <script>
 (function(){
-var T={"locale": "en-GB", "r_ssm": "per month", "r_year": "per year", "r_of": "of each payment", "vat_exempt": "VAT: under €15,000 you can be exempt (article 53 of the VAT Code), if your clients are in Portugal and you do not export. Clients abroad: check with an accountant.", "vat_next": "VAT: over €15,000 this year means you lose the exemption from 1 January next year (article 58). Plan your prices now.", "vat_now": "VAT: over €18,750 the exemption ends immediately, from the invoice that crosses the limit (article 58). Talk to an accountant.", "first_note": "First 12 months: no contributions, but keep saving. Your first IRS bill arrives the following summer.", "gap_note": "The 15% rule added {gap} to your taxable income because no business expenses were classified.", "high_note": "Above €80,000 of taxable income other rules may apply that this calculator does not cover.", "min_note": "Low income: for article 151 activities, the minimum of existence (article 70 of the IRS Code) can reduce your IRS, possibly to zero, below about €16,600 a year. The IRS shown here does not include it."};
+var T={"locale": "en-GB", "r_ssm": "per month", "r_year": "per year", "r_of": "of each payment", "vat_exempt": "VAT: under €15,000 you can be exempt (article 53 of the VAT Code), if your clients are in Portugal and you do not export. Clients abroad: check with an accountant.", "vat_next": "VAT: over €15,000 this year means you lose the exemption from 1 January next year (article 58). Plan your prices now.", "vat_now": "VAT: over €18,750 the exemption ends immediately, from the invoice that crosses the limit (article 58). Talk to an accountant.", "first_note": "First 12 months: no contributions, but keep saving. Your first IRS bill arrives the following summer.", "gap_note": "The 15% rule added {gap} to your taxable income because no business expenses were classified.", "high_note": "Above €80,000 of taxable income other rules may apply that this calculator does not cover.", "min_note": "Low income: for article 151 activities, the minimum of existence (article 70 of the IRS Code) can reduce your IRS, possibly to zero, below about €16,600 a year. The IRS shown here does not include it.", "offer": "Track every payment and set aside that %s automatically: <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>Freelancer Business Toolkit spreadsheet, €7 →</b></a>"};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
@@ -113,6 +115,7 @@ function run(){
  if(r.high) n.push(T.high_note);
  if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
+ $('offer').innerHTML=+$('gross').value>0?T.offer.replace('%s',$('pct').textContent):'';
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }
 ['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});
