@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Net Salary Calculator Portugal 2026 (Gross to Net, IRS and Social Security)</title>
+<meta name="description" content="Free gross-to-net salary calculator for employees in Portugal in 2026: 11% Social Security, IRS with the November 2026 rates, 14 or 12 payments and IRS Jovem.">
+<link rel="canonical" href="https://recibos-verdes.github.io/salary/">
+<link rel="alternate" hreflang="en" href="https://recibos-verdes.github.io/salary/">
+<link rel="alternate" hreflang="pt-BR" href="https://recibos-verdes.github.io/pt/salario-liquido/">
+<meta property="og:title" content="Net Salary Calculator Portugal 2026 (Gross to Net, IRS and Social Security)">
+<meta property="og:description" content="Free gross-to-net salary calculator for employees in Portugal in 2026: 11% Social Security, IRS with the November 2026 rates, 14 or 12 payments and IRS Jovem.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e2a54'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23f4be28' font-family='Arial' font-weight='700'%3E%E2%82%AC%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#f6f1e6;--card:#fff;--ink:#14213a;--muted:#55607a;--navy:#0e2a54;--blue:#1c56a0;--yel:#f4be28;--line:#d9d2c3;--ok:#1f7a4d;--warn:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1628;--card:#13233d;--ink:#e9eef7;--muted:#a8b4c9;--navy:#cfe0ff;--blue:#7fb0f5;--line:#2a3d5c;--ok:#5fd39a;--warn:#f4be28}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.band{height:56px;background:repeating-linear-gradient(45deg,#1c56a0 0 10px,#f6f1e6 10px 20px);border-bottom:5px solid var(--yel)}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.top{display:flex;justify-content:flex-end;font-size:14px}.top a{color:var(--blue)}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:12px 0 10px;color:var(--navy)}
+.lead{color:var(--muted);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
+label{display:block;font-weight:600;margin:0 0 6px}
+input[type=number]{width:100%;font-size:22px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+.opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.opt input{margin-top:4px}
+fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (max-width:520px){.grid{grid-template-columns:1fr}}
+.k{background:var(--bg);border-radius:12px;padding:14px}.k .l{font-size:13px;color:var(--muted)}.k .v{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}.k .s{font-size:13px;color:var(--muted)}
+.k.hi{background:var(--navy);color:#fff}.k.hi .l,.k.hi .s{color:#d4def0}
+@media (prefers-color-scheme:dark){.k.hi{background:#f4be28;color:#0b1628}.k.hi .l,.k.hi .s{color:#2b2b2b}}
+.note{margin:12px 0 0;padding:10px 12px;border-left:4px solid var(--yel);background:var(--bg);border-radius:6px;font-size:14px}
+.book{border:2px solid var(--yel)}.book h2{margin:0 0 6px;font-size:20px;color:var(--navy)}
+.card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
+</style>
+<style>select{width:100%;padding:12px 14px;font-size:16px;border-radius:10px;border:1px solid #2a3b5c;background:#0f1d36;color:inherit;margin:6px 0 14px}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Net Salary Calculator Portugal 2026 (Gross to Net, IRS and Social Security)", "description": "Free gross-to-net salary calculator for employees in Portugal in 2026: 11% Social Security, IRS with the November 2026 rates, 14 or 12 payments and IRS Jovem.", "url": "https://recibos-verdes.github.io/salary/", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<main>
+<div class="top"><a href="../">← Freelancer calculator</a> · <a href="../pt/salario-liquido/">Português</a></div>
+<h1>Net salary calculator Portugal 2026</h1>
+<p class="lead">For employees (trabalho por conta de outrem). Type your gross monthly salary and see your take-home pay after 11% Social Security and IRS, with the 2026 rates.</p>
+<section class="card">
+<label for="gross">Gross monthly salary (€)</label>
+<input id="gross" type="number" min="0" step="50" value="1500" inputmode="decimal">
+<label for="pays">Number of payments per year</label>
+<select id="pays"><option value="14">14 (with holiday and Christmas pay)</option><option value="12">12 (holiday and Christmas pay spread over the year)</option></select>
+<label for="jovem">IRS Jovem (35 or younger, first years of work)</label>
+<select id="jovem"><option value="0">Not applicable</option><option value="1">1st year (100% exempt)</option><option value="0.75">Years 2–4 (75% exempt)</option><option value="0.5">Years 5–7 (50% exempt)</option><option value="0.25">Years 8–10 (25% exempt)</option></select>
+</section>
+<section class="card">
+<div class="grid">
+<div class="k hi"><div class="l">Net per payment</div><div class="v" id="nm"></div></div>
+<div class="k"><div class="l">Net per year</div><div class="v" id="ny"></div></div>
+<div class="k"><div class="l">Social Security (11%)</div><div class="v" id="ss"></div><div class="s">per payment</div></div>
+<div class="k"><div class="l">IRS (annual average)</div><div class="v" id="irs"></div><div class="s">per payment</div></div>
+<div class="k"><div class="l">Total deducted</div><div class="v" id="rate"></div></div>
+<div class="k"><div class="l">Cost to your employer</div><div class="v" id="emp"></div><div class="s">per payment</div></div>
+</div>
+</section>
+<section class="card">
+<h2>Freelancer instead?</h2>
+<p>On recibos verdes the rules are different (Social Security 21.4% of 70%, IRS on 75% of what you invoice).</p>
+<a class="btn" href="../">Open the freelancer calculator</a>
+</section>
+<section class="card">
+<h2>How it is calculated</h2>
+<ul><li>Social Security: 11% of gross salary, paid by the employee. The employer pays another 23.75% on top.</li><li>IRS: annual calculation with the 2026 rates (article 68 of the IRS Code, Decree-Law 212/2026), after the specific deduction of €4,587.09 (or your Social Security, if higher). Single taxpayer, no dependants.</li><li>Includes the minimum of existence (article 70 of the IRS Code): incomes up to €12,880 a year pay no IRS, with a gradual phase-out just above. Also includes the €250 deduction for general family expenses, which almost everyone gets through e-fatura.</li><li>Your monthly withholding follows official tables and can differ: the difference is settled in your IRS return. Other deductions (health, education, rent, dependants) usually lower the final IRS further.</li></ul>
+<p><small>General information, not tax advice. Rules as of December 2026.</small></p>
+</section>
+</main>
+<script>
+(function(){
+var B=[[8342,.122],[12587,.152],[17838,.207],[23089,.236],[29397,.306],[43090,.346],[46566,.431],[86634,.446],[1e15,.48]];
+function irs(c){var t=0,p=0;for(var i=0;i<B.length;i++){var l=B[i][0];if(c>p){t+=(Math.min(c,l)-p)*B[i][1];}p=l;}
+ if(c>80000)t+=(Math.min(c,250000)-80000)*.025; if(c>250000)t+=(c-250000)*.05; return t;}
+var L=document.documentElement.lang.indexOf('pt')==0?'pt-PT':'en-GB';
+var fm=new Intl.NumberFormat(L,{style:'currency',currency:'EUR'});
+function $(i){return document.getElementById(i)}
+function run(){
+ var m=Math.max(0,+$('gross').value||0), n=+$('pays').value, a=m*n;
+ var ss=a*0.11, jv=+$('jovem').value, ex=Math.min(a*jv,29542.15), inc=a-ex;
+ var spec=Math.min(inc,Math.max(4587.09,ss*(a?inc/a:0)));
+ var R=12880,G=a,K=250/0.122,LIM1=8342,Lx=R-K/3.6+LIM1/3.6,ab=0;
+ if(G<=R)ab=R-(spec+K); else if(G<=Lx)ab=R-2.6*(G-R)-(spec+K); else ab=Lx-LIM1-1.35*(G-Lx)-spec;
+ ab=Math.max(0,Math.min(ab,G-spec));
+ var col=Math.max(0,inc-spec-ab), t=Math.max(0,irs(col)-250);
+ var net=a-ss-t;
+ $('nm').textContent=fm.format(net/n); $('ny').textContent=fm.format(net);
+ $('ss').textContent=fm.format(ss/n); $('irs').textContent=fm.format(t/n);
+ $('rate').textContent=new Intl.NumberFormat(L,{style:'percent',maximumFractionDigits:1}).format(a?(ss+t)/a:0); $('emp').textContent=fm.format(m*1.2375);
+}
+['gross','pays','jovem'].forEach(function(i){$(i).addEventListener('input',run);$(i).addEventListener('change',run)});run();
+})();
+</script>
+</body>
+</html>
