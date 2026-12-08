@@ -94,7 +94,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="../calc.js"></script>
 <script>
 (function(){
-var T={"locale": "nl-NL", "r_ssm": "per maand", "r_year": "per jaar", "r_of": "van elke betaling", "vat_exempt": "Btw: onder € 15.000 kun je vrijgesteld zijn (artikel 53 van de btw-wet), als je klanten in Portugal zitten en je niet uitvoert. Klanten in het buitenland: vraag het een boekhouder.", "vat_next": "Btw: dit jaar boven € 15.000 komen betekent dat je de vrijstelling verliest op 1 januari van het volgende jaar (artikel 58). Plan je prijzen nu al.", "vat_now": "Btw: boven € 18.750 eindigt de vrijstelling direct, vanaf de factuur die de grens overschrijdt (artikel 58). Praat met een boekhouder.", "first_note": "Eerste 12 maanden: geen premie, maar blijf sparen. Je eerste IRS-aanslag komt de volgende zomer.", "gap_note": "De 15%-regel heeft {gap} bij je belastbaar inkomen opgeteld omdat er geen zakelijke kosten zijn geclassificeerd.", "high_note": "Boven € 80.000 belastbaar inkomen kunnen andere regels gelden die deze rekentool niet dekt."};
+var T={"locale": "nl-NL", "r_ssm": "per maand", "r_year": "per jaar", "r_of": "van elke betaling", "vat_exempt": "Btw: onder € 15.000 kun je vrijgesteld zijn (artikel 53 van de btw-wet), als je klanten in Portugal zitten en je niet uitvoert. Klanten in het buitenland: vraag het een boekhouder.", "vat_next": "Btw: dit jaar boven € 15.000 komen betekent dat je de vrijstelling verliest op 1 januari van het volgende jaar (artikel 58). Plan je prijzen nu al.", "vat_now": "Btw: boven € 18.750 eindigt de vrijstelling direct, vanaf de factuur die de grens overschrijdt (artikel 58). Praat met een boekhouder.", "first_note": "Eerste 12 maanden: geen premie, maar blijf sparen. Je eerste IRS-aanslag komt de volgende zomer.", "gap_note": "De 15%-regel heeft {gap} bij je belastbaar inkomen opgeteld omdat er geen zakelijke kosten zijn geclassificeerd.", "high_note": "Boven € 80.000 belastbaar inkomen kunnen andere regels gelden die deze rekentool niet dekt.", "min_note": "Laag inkomen: bij activiteiten van artikel 151 kan het bestaansminimum (artikel 70 van de IRS-wet) je IRS verlagen, tot nul, onder ongeveer € 16.600 per jaar. De IRS hier houdt daar geen rekening mee."};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
@@ -109,6 +109,7 @@ function run(){
  if($('first').checked) n.push(T.first_note);
  if(r.gap>0) n.push(T.gap_note.replace('{gap}',f2.format(r.gap)));
  if(r.high) n.push(T.high_note);
+ if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }

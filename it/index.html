@@ -94,7 +94,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="../calc.js"></script>
 <script>
 (function(){
-var T={"locale": "it-IT", "r_ssm": "al mese", "r_year": "all'anno", "r_of": "di ogni pagamento", "vat_exempt": "IVA: sotto i 15.000 € puoi essere esente (articolo 53 del Codice IVA), se i clienti sono in Portogallo e non esporti. Clienti all'estero: verifica con un commercialista.", "vat_next": "IVA: superare i 15.000 € quest'anno significa perdere l'esenzione dal 1° gennaio dell'anno successivo (articolo 58). Pianifica già i prezzi.", "vat_now": "IVA: oltre i 18.750 € l'esenzione finisce subito, dalla fattura che supera il limite (articolo 58). Parla con un commercialista.", "first_note": "Primi 12 mesi: niente contributi, ma continua a risparmiare. La prima IRS arriva l'estate successiva.", "gap_note": "La regola del 15% ha aggiunto {gap} al reddito imponibile perché non ci sono spese professionali classificate.", "high_note": "Oltre 80.000 € di reddito imponibile possono valere altre regole che questo calcolatore non copre."};
+var T={"locale": "it-IT", "r_ssm": "al mese", "r_year": "all'anno", "r_of": "di ogni pagamento", "vat_exempt": "IVA: sotto i 15.000 € puoi essere esente (articolo 53 del Codice IVA), se i clienti sono in Portogallo e non esporti. Clienti all'estero: verifica con un commercialista.", "vat_next": "IVA: superare i 15.000 € quest'anno significa perdere l'esenzione dal 1° gennaio dell'anno successivo (articolo 58). Pianifica già i prezzi.", "vat_now": "IVA: oltre i 18.750 € l'esenzione finisce subito, dalla fattura che supera il limite (articolo 58). Parla con un commercialista.", "first_note": "Primi 12 mesi: niente contributi, ma continua a risparmiare. La prima IRS arriva l'estate successiva.", "gap_note": "La regola del 15% ha aggiunto {gap} al reddito imponibile perché non ci sono spese professionali classificate.", "high_note": "Oltre 80.000 € di reddito imponibile possono valere altre regole che questo calcolatore non copre.", "min_note": "Redditi bassi: per le attività dell’articolo 151, il minimo di esistenza (articolo 70 del Codice IRS) può ridurre la tua IRS, fino a zero, sotto circa 16.600 € l’anno. L’IRS mostrata qui non lo include."};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
@@ -109,6 +109,7 @@ function run(){
  if($('first').checked) n.push(T.first_note);
  if(r.gap>0) n.push(T.gap_note.replace('{gap}',f2.format(r.gap)));
  if(r.high) n.push(T.high_note);
+ if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }

@@ -94,7 +94,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="../calc.js"></script>
 <script>
 (function(){
-var T={"locale": "de-DE", "r_ssm": "pro Monat", "r_year": "pro Jahr", "r_of": "jeder Zahlung", "vat_exempt": "Umsatzsteuer: Unter 15.000 € können Sie befreit sein (Artikel 53 des Umsatzsteuergesetzbuchs), wenn Ihre Kunden in Portugal sitzen und Sie nicht ausführen. Kunden im Ausland: mit einem Buchhalter klären.", "vat_next": "Umsatzsteuer: Mehr als 15.000 € in diesem Jahr bedeutet, dass die Befreiung am 1. Januar des Folgejahres endet (Artikel 58). Planen Sie Ihre Preise jetzt.", "vat_now": "Umsatzsteuer: Über 18.750 € endet die Befreiung sofort, ab der Rechnung, die die Grenze überschreitet (Artikel 58). Sprechen Sie mit einem Buchhalter.", "first_note": "Erste 12 Monate: keine Beiträge, aber sparen Sie trotzdem. Ihre erste IRS-Rechnung kommt im folgenden Sommer.", "gap_note": "Die 15-%-Regel hat {gap} zu Ihrem steuerpflichtigen Einkommen hinzugerechnet, weil keine betrieblichen Ausgaben zugeordnet sind.", "high_note": "Über 80.000 € steuerpflichtigem Einkommen können andere Regeln gelten, die dieser Rechner nicht abdeckt."};
+var T={"locale": "de-DE", "r_ssm": "pro Monat", "r_year": "pro Jahr", "r_of": "jeder Zahlung", "vat_exempt": "Umsatzsteuer: Unter 15.000 € können Sie befreit sein (Artikel 53 des Umsatzsteuergesetzbuchs), wenn Ihre Kunden in Portugal sitzen und Sie nicht ausführen. Kunden im Ausland: mit einem Buchhalter klären.", "vat_next": "Umsatzsteuer: Mehr als 15.000 € in diesem Jahr bedeutet, dass die Befreiung am 1. Januar des Folgejahres endet (Artikel 58). Planen Sie Ihre Preise jetzt.", "vat_now": "Umsatzsteuer: Über 18.750 € endet die Befreiung sofort, ab der Rechnung, die die Grenze überschreitet (Artikel 58). Sprechen Sie mit einem Buchhalter.", "first_note": "Erste 12 Monate: keine Beiträge, aber sparen Sie trotzdem. Ihre erste IRS-Rechnung kommt im folgenden Sommer.", "gap_note": "Die 15-%-Regel hat {gap} zu Ihrem steuerpflichtigen Einkommen hinzugerechnet, weil keine betrieblichen Ausgaben zugeordnet sind.", "high_note": "Über 80.000 € steuerpflichtigem Einkommen können andere Regeln gelten, die dieser Rechner nicht abdeckt.", "min_note": "Geringes Einkommen: Bei Tätigkeiten nach Artikel 151 kann das Existenzminimum (Artikel 70 des IRS-Gesetzes) Ihre IRS unter etwa 16.600 € im Jahr senken, bis auf null. Die hier gezeigte IRS berücksichtigt das nicht."};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
@@ -109,6 +109,7 @@ function run(){
  if($('first').checked) n.push(T.first_note);
  if(r.gap>0) n.push(T.gap_note.replace('{gap}',f2.format(r.gap)));
  if(r.high) n.push(T.high_note);
+ if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }
