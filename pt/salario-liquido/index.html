@@ -8,6 +8,11 @@
 <link rel="canonical" href="https://recibos-verdes.github.io/pt/salario-liquido/">
 <link rel="alternate" hreflang="en" href="https://recibos-verdes.github.io/salary/">
 <link rel="alternate" hreflang="pt-BR" href="https://recibos-verdes.github.io/pt/salario-liquido/">
+<link rel="alternate" hreflang="es" href="https://recibos-verdes.github.io/es/salario-neto/">
+<link rel="alternate" hreflang="fr" href="https://recibos-verdes.github.io/fr/salaire-net/">
+<link rel="alternate" hreflang="de" href="https://recibos-verdes.github.io/de/nettogehalt/">
+<link rel="alternate" hreflang="it" href="https://recibos-verdes.github.io/it/stipendio-netto/">
+<link rel="alternate" hreflang="nl" href="https://recibos-verdes.github.io/nl/nettosalaris/">
 <meta property="og:title" content="Calculadora de Salário Líquido Portugal 2026 (bruto para líquido, IRS e Segurança Social)">
 <meta property="og:description" content="Calculadora gratuita de salário líquido para trabalhadores por conta de outrem em Portugal em 2026: Segurança Social de 11%, IRS com as taxas de novembro de 2026, 14 ou 12 pagamentos e IRS Jovem.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e2a54'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23f4be28' font-family='Arial' font-weight='700'%3E%E2%82%AC%3C/text%3E%3C/svg%3E">
@@ -78,7 +83,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 var B=[[8342,.122],[12587,.152],[17838,.207],[23089,.236],[29397,.306],[43090,.346],[46566,.431],[86634,.446],[1e15,.48]];
 function irs(c){var t=0,p=0;for(var i=0;i<B.length;i++){var l=B[i][0];if(c>p){t+=(Math.min(c,l)-p)*B[i][1];}p=l;}
  if(c>80000)t+=(Math.min(c,250000)-80000)*.025; if(c>250000)t+=(c-250000)*.05; return t;}
-var L=document.documentElement.lang.indexOf('pt')==0?'pt-PT':'en-GB';
+var hl=document.documentElement.lang,L={pt:'pt-PT',es:'es-ES',fr:'fr-FR',de:'de-DE',it:'it-IT',nl:'nl-NL'}[hl.slice(0,2)]||'en-GB';
 var fm=new Intl.NumberFormat(L,{style:'currency',currency:'EUR'});
 function $(i){return document.getElementById(i)}
 function run(){
