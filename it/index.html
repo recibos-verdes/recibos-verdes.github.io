@@ -44,11 +44,12 @@ fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom
 .card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
 h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcolatore tasse per autonomi in Portogallo 2026 (partita IVA, recibos verdes)", "description": "Calcolatore gratuito: quanto paghi di previdenza sociale e IRS come autonomo (recibos verdes, la partita IVA portoghese) in Portogallo nel 2026, con le nuove aliquote IRS di novembre 2026.", "url": "https://recibos-verdes.github.io/it/", "inLanguage": "it", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 </head>
 <body>
 <div class="band" aria-hidden="true"></div>
 <main>
-<div class="top"><a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt-BR">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a> · <b>Italiano</b> · <a href="../nl/" hreflang="nl">Nederlands</a></div>
+<div class="top"><a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt-BR">Português</a> · <a href="/pt-pt/" hreflang="pt-PT">Português (Portugal)</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a> · <b>Italiano</b> · <a href="../nl/" hreflang="nl">Nederlands</a></div>
 <h1>Quante tasse pago come autonomo in Portogallo?</h1>
 <p class="lead">Recibos verdes (la "partita IVA" portoghese), regole 2026, comprese le nuove aliquote IRS approvate a novembre 2026. Inserisci quanto fatturi all'anno e vedi previdenza sociale, IRS e quanto mettere da parte.</p>
 
@@ -78,7 +79,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>Guide</h2>
-<ul><li><a href="guide/previdenza-sociale-2026/">Previdenza sociale per autonomi (2026)</a></li><li><a href="guide/aliquote-irs-2026/">Aliquote IRS 2026: la nuova tabella di novembre</a></li><li><a href="guide/esenzione-iva-15000/">Esenzione IVA: 15.000 € e la trappola dei 18.750 €</a></li><li><a href="guide/quanto-mettere-da-parte/">Quanto mettere da parte di ogni pagamento</a></li><li><a href="guide/ritenuta-23/">La ritenuta del 23% e come esserne esenti</a></li><li><a href="guide/calendario-fiscale-2026/">Calendario fiscale, mese per mese</a></li><li><a href="guide/primo-anno/">Il primo anno a recibos verdes</a></li><li><a href="guide/aprire-attivita/">Come aprire l'attività, passo per passo</a></li><li><a href="guide/emettere-recibo-verde/">Come emettere un recibo verde</a></li><li><a href="guide/irs-jovem/">IRS Jovem per autonomi</a></li><li><a href="guide/lavoro-dipendente-e-recibos-verdes/">Recibos verdes oltre a un lavoro dipendente</a></li><li><a href="guide/errori-comuni/">12 errori costosi da evitare</a></li><li><a href="guide/clienti-esteri/">Lavorare per clienti esteri</a></li><li><a href="guide/recibos-verdes-o-stipendio/">Quanto fatturare per pareggiare uno stipendio</a></li><li><a href="guide/salario-minimo-2026/">Salario minimo 2026: 920 € lordi, netto e visti</a></li></ul>
+<ul><li><a href="stipendio-netto/"><b>Calcolo stipendio netto (dipendenti)</b></a></li><li><a href="guide/previdenza-sociale-2026/">Previdenza sociale per autonomi (2026)</a></li><li><a href="guide/aliquote-irs-2026/">Aliquote IRS 2026: la nuova tabella di novembre</a></li><li><a href="guide/esenzione-iva-15000/">Esenzione IVA: 15.000 € e la trappola dei 18.750 €</a></li><li><a href="guide/quanto-mettere-da-parte/">Quanto mettere da parte di ogni pagamento</a></li><li><a href="guide/ritenuta-23/">La ritenuta del 23% e come esserne esenti</a></li><li><a href="guide/calendario-fiscale-2026/">Calendario fiscale, mese per mese</a></li><li><a href="guide/primo-anno/">Il primo anno a recibos verdes</a></li><li><a href="guide/aprire-attivita/">Come aprire l'attività, passo per passo</a></li><li><a href="guide/emettere-recibo-verde/">Come emettere un recibo verde</a></li><li><a href="guide/irs-jovem/">IRS Jovem per autonomi</a></li><li><a href="guide/lavoro-dipendente-e-recibos-verdes/">Recibos verdes oltre a un lavoro dipendente</a></li><li><a href="guide/errori-comuni/">12 errori costosi da evitare</a></li><li><a href="guide/clienti-esteri/">Lavorare per clienti esteri</a></li><li><a href="guide/recibos-verdes-o-stipendio/">Quanto fatturare per pareggiare uno stipendio</a></li><li><a href="guide/salario-minimo-2026/">Salario minimo 2026: 920 € lordi, netto e visti</a></li></ul>
 </section>
 
 <section class="card book">
@@ -124,6 +125,7 @@ function run(){
 }
 ['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});
 $('jovem').addEventListener('change',run);
+(function(){var q=new URLSearchParams(location.search);if(q.get('v'))$('gross').value=q.get('v');if(q.get('a')=='0.35')document.querySelector('input[name=act][value="0.35"]').checked=true;if(q.get('first')=='1')$('first').checked=true;if(q.get('j'))$('jovem').value=q.get('j');})();
 document.querySelectorAll('input[name=act]').forEach(function(e){e.addEventListener('change',run)});
 run();
 })();

@@ -45,11 +45,12 @@ fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom
 .card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
 h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Freelancer Tax Calculator Portugal 2026 (Recibos Verdes)", "description": "Free calculator: how much Social Security and IRS you pay as a freelancer (recibos verdes) in Portugal in 2026, with the new November 2026 IRS rates.", "url": "https://recibos-verdes.github.io/", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 </head>
 <body>
 <div class="band" aria-hidden="true"></div>
 <main>
-<div class="top"><b>English</b> · <a href="pt/" hreflang="pt-BR">Português</a> · <a href="es/" hreflang="es">Español</a> · <a href="fr/" hreflang="fr">Français</a> · <a href="de/" hreflang="de">Deutsch</a> · <a href="it/" hreflang="it">Italiano</a> · <a href="nl/" hreflang="nl">Nederlands</a></div>
+<div class="top"><b>English</b> · <a href="pt/" hreflang="pt-BR">Português</a> · <a href="/pt-pt/" hreflang="pt-PT">Português (Portugal)</a> · <a href="es/" hreflang="es">Español</a> · <a href="fr/" hreflang="fr">Français</a> · <a href="de/" hreflang="de">Deutsch</a> · <a href="it/" hreflang="it">Italiano</a> · <a href="nl/" hreflang="nl">Nederlands</a></div>
 <h1>How much tax do I pay as a freelancer in Portugal?</h1>
 <p class="lead">Recibos verdes, 2026 rules, including the new IRS rates approved in November 2026. Type your yearly invoicing and see Social Security, IRS and how much to put aside.</p>
 
@@ -125,6 +126,7 @@ function run(){
 }
 ['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});
 $('jovem').addEventListener('change',run);
+(function(){var q=new URLSearchParams(location.search);if(q.get('v'))$('gross').value=q.get('v');if(q.get('a')=='0.35')document.querySelector('input[name=act][value="0.35"]').checked=true;if(q.get('first')=='1')$('first').checked=true;if(q.get('j'))$('jovem').value=q.get('j');})();
 document.querySelectorAll('input[name=act]').forEach(function(e){e.addEventListener('change',run)});
 run();
 })();
