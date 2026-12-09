@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRS Jovem calculator for freelancers (recibos verdes) 2026</title>
+<meta name="description" content="Simulate IRS Jovem on recibos verdes: IRS with and without it from €15,000 to €50,000 a year, year 1 and years 2-4, 2026 rates, €29,542.15 cap.">
+<link rel="canonical" href="https://recibos-verdes.github.io/guides/irs-jovem-calculator/">
+<link rel="alternate" hreflang="en" href="https://recibos-verdes.github.io/guides/irs-jovem-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://recibos-verdes.github.io/guides/irs-jovem-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://recibos-verdes.github.io/pt/guias/simulador-irs-jovem/">
+<link rel="alternate" hreflang="pt-PT" href="https://recibos-verdes.github.io/pt-pt/guias/simulador-irs-jovem/">
+<meta property="og:title" content="IRS Jovem calculator for freelancers (recibos verdes) 2026">
+<meta property="og:description" content="Simulate IRS Jovem on recibos verdes: IRS with and without it from €15,000 to €50,000 a year, year 1 and years 2-4, 2026 rates, €29,542.15 cap.">
+<meta property="og:type" content="article">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e2a54'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23f4be28' font-family='Arial' font-weight='700'%3E%E2%82%AC%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#f6f1e6;--card:#fff;--ink:#14213a;--muted:#55607a;--navy:#0e2a54;--blue:#1c56a0;--yel:#f4be28;--line:#d9d2c3;--ok:#1f7a4d;--warn:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1628;--card:#13233d;--ink:#e9eef7;--muted:#a8b4c9;--navy:#cfe0ff;--blue:#7fb0f5;--line:#2a3d5c;--ok:#5fd39a;--warn:#f4be28}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.band{height:56px;background:repeating-linear-gradient(45deg,#1c56a0 0 10px,#f6f1e6 10px 20px);border-bottom:5px solid var(--yel)}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.top{display:flex;justify-content:flex-end;font-size:14px}.top a{color:var(--blue)}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:12px 0 10px;color:var(--navy)}
+.lead{color:var(--muted);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
+label{display:block;font-weight:600;margin:0 0 6px}
+input[type=number]{width:100%;font-size:22px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.opt input{margin-top:4px}
+fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (max-width:520px){.grid{grid-template-columns:1fr}}
+.k{background:var(--bg);border-radius:12px;padding:14px}.k .l{font-size:13px;color:var(--muted)}.k .v{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}.k .s{font-size:13px;color:var(--muted)}
+.k.hi{background:var(--navy);color:#fff}.k.hi .l,.k.hi .s{color:#d4def0}
+@media (prefers-color-scheme:dark){.k.hi{background:#f4be28;color:#0b1628}.k.hi .l,.k.hi .s{color:#2b2b2b}}
+.note{margin:12px 0 0;padding:10px 12px;border-left:4px solid var(--yel);background:var(--bg);border-radius:6px;font-size:14px}
+.book{border:2px solid var(--yel)}.book h2{margin:0 0 6px;font-size:20px;color:var(--navy)}
+.card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
+
+article h2{margin-top:28px;color:var(--navy)}article table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+article th,article td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}article th{background:var(--bg)}
+.tw{overflow-x:auto}.crumb{font-size:14px;display:flex;justify-content:space-between}.crumb a{color:var(--blue)}</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<main>
+<div class="crumb"><a href="../../">← Calculator</a><a href="../../pt/guias/simulador-irs-jovem/" hreflang="pt-BR">Em português</a></div>
+<h1>IRS Jovem calculator for freelancers (2026)</h1>
+<p class="card" style="padding:12px 16px;font-size:15px">📘 This guide is based on the book <b>Freelancing in Portugal 2026</b>. <a href="https://www.amazon.com/dp/B0GX3217PL?tag=recibosverdes-20" rel="sponsored noopener"><b>See it on Amazon →</b></a></p>
+<article class="card">
+<p>If you are <strong>35 or younger</strong> and work on recibos verdes,
+IRS Jovem can cut your IRS to zero in your first year and by most of it
+in the years after. The free calculator on this site now has an
+<strong>IRS Jovem</strong> option, so you can see the effect on your own
+numbers.</p>
+<h2 id="what-irs-jovem-is">What IRS Jovem is</h2>
+<p>A partial IRS exemption on work income (categories A and B), in
+article 12-B of the IRS Code (Law 45-A/2024). For freelancers in the
+simplified regime it applies to the taxable income (75% of what you
+invoice for article 151 services, or 35% for other services).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Year of the regime</th>
+<th>Share exempt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1st year</td>
+<td><strong>100%</strong></td>
+</tr>
+<tr>
+<td>2nd to 4th year</td>
+<td><strong>75%</strong></td>
+</tr>
+<tr>
+<td>5th to 7th year</td>
+<td><strong>50%</strong></td>
+</tr>
+<tr>
+<td>8th to 10th year</td>
+<td><strong>25%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The exempt amount is capped at <strong>55 × IAS a year</strong>:
+with the 2026 IAS of €537.13, <strong>€29,542.15</strong>.</li>
+<li>The exempt part still counts to work out the rate: the calculator
+applies the average rate of your whole taxable income to the part that
+is not exempt.</li>
+<li>It is optional: you choose it on your IRS return (Modelo 3) every
+year.</li>
+</ul>
+<p>Who qualifies, and what it does not change, is in the guide <em>IRS
+Jovem for freelancers (2026)</em>.</p>
+<h2 id="irs-with-and-without-irs-jovem">IRS with and without IRS
+Jovem</h2>
+<p>Article 151 services (coefficient 0.75), after the first 12 months,
+business expenses classified in e-fatura, 2026 rates (Decree-Law
+212/2026). IRS before personal deductions.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Invoiced per year</th>
+<th>Social Security</th>
+<th>IRS without IRS Jovem</th>
+<th>IRS Jovem, year 1</th>
+<th>IRS Jovem, years 2-4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>€15,000</td>
+<td>€2,247.00</td>
+<td>€1,459.74</td>
+<td><strong>€0</strong></td>
+<td>€364.93</td>
+</tr>
+<tr>
+<td>€20,000</td>
+<td>€2,996.04</td>
+<td>€2,162.49</td>
+<td><strong>€0</strong></td>
+<td>€540.62</td>
+</tr>
+<tr>
+<td>€30,000</td>
+<td>€4,494.00</td>
+<td>€3,850.14</td>
+<td><strong>€0</strong></td>
+<td>€962.53</td>
+</tr>
+<tr>
+<td>€40,000</td>
+<td>€5,991.96</td>
+<td>€6,128.02</td>
+<td>€93.52</td>
+<td>€1,532.00</td>
+</tr>
+<tr>
+<td>€50,000</td>
+<td>€7,490.04</td>
+<td>€8,723.02</td>
+<td>€1,851.11</td>
+<td>€2,180.75</td>
+</tr>
+</tbody>
+</table></div>
+<p>What the table shows:</p>
+<ul>
+<li><strong>Year 1</strong>: up to about €39,400 invoiced, the whole
+taxable income fits under the €29,542.15 cap, so IRS is zero. Above
+that, only the part over the cap is taxed.</li>
+<li><strong>Years 2-4</strong>: 75% is exempt, so you pay roughly a
+quarter of the normal IRS until the cap starts to bite (taxable income
+above €39,389.53, about €52,500 invoiced).</li>
+<li><strong>Social Security does not change.</strong> At €30,000 a year
+you still pay €4,494 of contributions, with or without IRS Jovem.</li>
+<li>At €15,000 and €20,000 the minimum of existence (article 70) may
+also reduce the IRS without IRS Jovem; the calculator shows a note when
+that can happen.</li>
+</ul>
+<h2 id="how-to-use-the-calculator-option">How to use the calculator
+option</h2>
+<ol type="1">
+<li>Open the calculator: <a href="/">English</a> or <a
+href="/pt/">Português</a>.</li>
+<li>Type what you invoice per year and choose your activity.</li>
+<li>In <strong>IRS Jovem (35 or younger)</strong>, choose your year:
+<em>Year 1</em>, <em>Years 2–4</em>, <em>Years 5–7</em> or <em>Years
+8–10</em>. Leave <em>Not applicable</em> if you do not qualify.</li>
+<li>The IRS, “You keep” and “Set aside” figures update, and a note shows
+how much of your taxable income is exempt.</li>
+</ol>
+<p>Set aside less, but not nothing: clients may still withhold 23%
+during the year, and Social Security is due every month after your first
+12 months.</p>
+<p><em>General information, not tax advice. Rules as of December
+2026.</em></p>
+
+<p><small>General information, not tax advice. Rules as of December 2026. Always check the official sources or ask a certified accountant. Rules as of December 2026.</small></p>
+</article>
+<section class="card book">
+<h2>Calculate your own numbers</h2>
+<p>Type what you invoice per year and see Social Security, IRS and how much to put aside.</p>
+<a class="btn" href="../../">Open the free calculator</a>
+</section>
+<section class="card book">
+<h2>Want the whole system explained?</h2>
+<p>This calculator comes from the book <b>Freelancing in Portugal 2026</b>: opening your activity, recibos verdes step by step, quarterly declarations, the VAT traps, a month-by-month calendar and three worked examples.</p>
+<a class="btn" href="https://www.amazon.com/dp/B0GX3217PL?tag=recibosverdes-20" rel="sponsored noopener">See the book on Amazon</a>
+<p style="font-size:14px;margin-top:10px">Other Amazon stores: <a href="https://www.amazon.es/dp/B0GX3217PL" rel="noopener">amazon.es</a> · <a href="https://www.amazon.de/dp/B0GX3217PL" rel="noopener">amazon.de</a> · <a href="https://www.amazon.fr/dp/B0GX3217PL" rel="noopener">amazon.fr</a> · <a href="https://www.amazon.co.uk/dp/B0GX3217PL" rel="noopener">amazon.co.uk</a> · <a href="https://www.amazon.com.br/dp/B0GX3217PL" rel="noopener">amazon.com.br</a> · <a href="https://www.amazon.it/dp/B0GX3217PL" rel="noopener">amazon.it</a> · <a href="https://www.amazon.nl/dp/B0GX3217PL" rel="noopener">amazon.nl</a></p>
+<p style="margin-top:14px"><b>Free spreadsheet:</b> this calculator, an income tracker with €15,000/€18,750 VAT warnings, the deadline calendar and checklists. Excel, Numbers and Google Sheets, English + Português.</p>
+<a class="btn" href="https://payhip.com/b/Hzfhd" rel="noopener">Download the free spreadsheet</a>
+</section>
+<section class="card">
+<h2>More guides</h2>
+<ul><li><a href="../social-security-2026/">Social Security for freelancers (2026)</a></li><li><a href="../irs-rates-2026/">IRS rates 2026: the new November table</a></li><li><a href="../vat-exemption-15000/">VAT exemption: €15,000 and the €18,750 trap</a></li><li><a href="../withholding-23-percent/">The 23% withholding and how to be exempt</a></li><li><a href="../tax-calendar-2026/">Tax calendar, month by month</a></li><li><a href="../how-much-to-set-aside/">How much of each payment to set aside</a></li><li><a href="../first-year/">Your first year on recibos verdes</a></li><li><a href="../open-activity/">How to open activity, step by step</a></li><li><a href="../issue-recibo-verde/">How to issue a recibo verde</a></li><li><a href="../irs-jovem/">IRS Jovem for freelancers</a></li><li><a href="../job-and-recibos-verdes/">Recibos verdes with a full-time job</a></li><li><a href="../common-mistakes/">12 costly mistakes to avoid</a></li><li><a href="../foreign-clients/">Working for foreign clients</a></li><li><a href="../digital-nomad-visa-d8/">Digital nomad visa (D8): income and tax</a></li><li><a href="../d7-visa-income/">D7 visa: income needed and tax</a></li><li><a href="../ifici-nhr-2026/">IFICI, the "new NHR": does it apply to freelancers?</a></li><li><a href="../tax-residency-183-days/">Tax residency: the 183-day rule</a></li><li><a href="../nif-for-foreigners/">Getting a NIF as a foreigner</a></li><li><a href="../recibos-verdes-vs-company/">Recibos verdes or a company (Unipessoal Lda)?</a></li><li><a href="../eu-social-security-a1/">Insured in another EU country: the A1 certificate</a></li><li><a href="../minimum-wage-2026/">Minimum wage 2026: €920 gross, net and visas</a></li><li><a href="../freelance-rate-vs-salary/">How much to invoice to match a salary</a></li><li><a href="../quarterly-declaration-january-2027/">Quarterly Social Security declaration (Jan 2027)</a></li><li><a href="../take-home-pay-table/">Freelancer take-home pay table 2026</a></li><li><a href="../d8-visa-income-after-tax/">D8 visa €3,680/month: net after tax</a></li></ul>
+</section>
+<section id="loja" class="card" style="margin-top:24px"><h2>Freelancer Business Toolkit (€7)</h2><p>Invoices, income, expenses, clients and a live dashboard with how much to set aside for tax. Excel, Google Sheets and Numbers.</p><p><a class="btn" href="https://payhip.com/b/S7yBH" rel="noopener">Get the spreadsheet</a></p></section>
+<p id="aff" style="font-size:12px;color:#667085;margin-top:24px">As an Amazon Associate I earn from qualifying purchases (amazon.com links).</p>
+</main>
+</body>
+</html>

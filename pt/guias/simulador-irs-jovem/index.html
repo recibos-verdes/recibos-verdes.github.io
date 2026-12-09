@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador IRS Jovem para recibos verdes 2026</title>
+<meta name="description" content="Simule o IRS Jovem a recibos verdes: IRS com e sem isenção de €15.000 a €50.000 por ano, no 1.º ano e do 2.º ao 4.º, taxas de 2026, teto €29.542,15.">
+<link rel="canonical" href="https://recibos-verdes.github.io/pt/guias/simulador-irs-jovem/">
+<link rel="alternate" hreflang="en" href="https://recibos-verdes.github.io/guides/irs-jovem-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://recibos-verdes.github.io/guides/irs-jovem-calculator/">
+<link rel="alternate" hreflang="pt-BR" href="https://recibos-verdes.github.io/pt/guias/simulador-irs-jovem/">
+<link rel="alternate" hreflang="pt-PT" href="https://recibos-verdes.github.io/pt-pt/guias/simulador-irs-jovem/">
+<meta property="og:title" content="Simulador IRS Jovem para recibos verdes 2026">
+<meta property="og:description" content="Simule o IRS Jovem a recibos verdes: IRS com e sem isenção de €15.000 a €50.000 por ano, no 1.º ano e do 2.º ao 4.º, taxas de 2026, teto €29.542,15.">
+<meta property="og:type" content="article">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e2a54'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23f4be28' font-family='Arial' font-weight='700'%3E%E2%82%AC%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#f6f1e6;--card:#fff;--ink:#14213a;--muted:#55607a;--navy:#0e2a54;--blue:#1c56a0;--yel:#f4be28;--line:#d9d2c3;--ok:#1f7a4d;--warn:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1628;--card:#13233d;--ink:#e9eef7;--muted:#a8b4c9;--navy:#cfe0ff;--blue:#7fb0f5;--line:#2a3d5c;--ok:#5fd39a;--warn:#f4be28}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.band{height:56px;background:repeating-linear-gradient(45deg,#1c56a0 0 10px,#f6f1e6 10px 20px);border-bottom:5px solid var(--yel)}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.top{display:flex;justify-content:flex-end;font-size:14px}.top a{color:var(--blue)}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:12px 0 10px;color:var(--navy)}
+.lead{color:var(--muted);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
+label{display:block;font-weight:600;margin:0 0 6px}
+input[type=number]{width:100%;font-size:22px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.opt input{margin-top:4px}
+fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (max-width:520px){.grid{grid-template-columns:1fr}}
+.k{background:var(--bg);border-radius:12px;padding:14px}.k .l{font-size:13px;color:var(--muted)}.k .v{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}.k .s{font-size:13px;color:var(--muted)}
+.k.hi{background:var(--navy);color:#fff}.k.hi .l,.k.hi .s{color:#d4def0}
+@media (prefers-color-scheme:dark){.k.hi{background:#f4be28;color:#0b1628}.k.hi .l,.k.hi .s{color:#2b2b2b}}
+.note{margin:12px 0 0;padding:10px 12px;border-left:4px solid var(--yel);background:var(--bg);border-radius:6px;font-size:14px}
+.book{border:2px solid var(--yel)}.book h2{margin:0 0 6px;font-size:20px;color:var(--navy)}
+.card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
+h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
+
+article h2{margin-top:28px;color:var(--navy)}article table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+article th,article td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}article th{background:var(--bg)}
+.tw{overflow-x:auto}.crumb{font-size:14px;display:flex;justify-content:space-between}.crumb a{color:var(--blue)}</style>
+</head>
+<body>
+<div class="band" aria-hidden="true"></div>
+<main>
+<div class="crumb"><a href="../../">← Calculadora</a><a href="../../../guides/irs-jovem-calculator/" hreflang="en">In English</a></div>
+<h1>Simulador IRS Jovem para recibos verdes (2026)</h1>
+<p class="card" style="padding:12px 16px;font-size:15px">📘 Este guia vem do livro <b>Recibos Verdes em Portugal 2026</b>. <a href="https://www.amazon.com.br/dp/B0H3M5HPD7" rel="noopener"><b>Ver na Amazon →</b></a></p>
+<article class="card">
+<p>Se você tem <strong>até 35 anos</strong> e trabalha a recibos verdes,
+o IRS Jovem pode zerar o seu IRS no primeiro ano e cortar a maior parte
+dele nos anos seguintes. A calculadora grátis deste site agora tem a
+opção <strong>IRS Jovem</strong>, para você ver o efeito nos seus
+próprios números.</p>
+<h2 id="o-que-é-o-irs-jovem">O que é o IRS Jovem</h2>
+<p>Uma isenção parcial de IRS sobre os rendimentos do trabalho
+(categorias A e B), no artigo 12.º-B do Código do IRS (Lei 45-A/2024).
+Para quem está no regime simplificado, vale sobre o rendimento
+tributável (75% do que você fatura em serviços do artigo 151.º, ou 35%
+nos outros serviços).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ano do regime</th>
+<th>Parte isenta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.º ano</td>
+<td><strong>100%</strong></td>
+</tr>
+<tr>
+<td>2.º ao 4.º ano</td>
+<td><strong>75%</strong></td>
+</tr>
+<tr>
+<td>5.º ao 7.º ano</td>
+<td><strong>50%</strong></td>
+</tr>
+<tr>
+<td>8.º ao 10.º ano</td>
+<td><strong>25%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>A parte isenta tem um teto de <strong>55 × IAS por ano</strong>: com
+o IAS de 2026 (€537,13), <strong>€29.542,15</strong>.</li>
+<li>A parte isenta continua contando para definir a taxa: a calculadora
+aplica a taxa média de todo o rendimento tributável à parte que não fica
+isenta.</li>
+<li>É opcional: você escolhe na declaração de IRS (Modelo 3), todo
+ano.</li>
+</ul>
+<p>Quem tem direito e o que não muda estão no guia <em>IRS Jovem para
+trabalhadores independentes (2026)</em>.</p>
+<h2 id="irs-com-e-sem-irs-jovem">IRS com e sem IRS Jovem</h2>
+<p>Serviços do artigo 151.º (coeficiente 0,75), depois dos primeiros 12
+meses, despesas da atividade classificadas no e-fatura, taxas de 2026
+(Decreto-Lei 212/2026). IRS antes das deduções pessoais.</p>
+<div class="tw"><table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Faturamento por ano</th>
+<th>Segurança Social</th>
+<th>IRS sem IRS Jovem</th>
+<th>IRS Jovem, 1.º ano</th>
+<th>IRS Jovem, 2.º ao 4.º ano</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>€15.000</td>
+<td>€2.247,00</td>
+<td>€1.459,74</td>
+<td><strong>€0</strong></td>
+<td>€364,93</td>
+</tr>
+<tr>
+<td>€20.000</td>
+<td>€2.996,04</td>
+<td>€2.162,49</td>
+<td><strong>€0</strong></td>
+<td>€540,62</td>
+</tr>
+<tr>
+<td>€30.000</td>
+<td>€4.494,00</td>
+<td>€3.850,14</td>
+<td><strong>€0</strong></td>
+<td>€962,53</td>
+</tr>
+<tr>
+<td>€40.000</td>
+<td>€5.991,96</td>
+<td>€6.128,02</td>
+<td>€93,52</td>
+<td>€1.532,00</td>
+</tr>
+<tr>
+<td>€50.000</td>
+<td>€7.490,04</td>
+<td>€8.723,02</td>
+<td>€1.851,11</td>
+<td>€2.180,75</td>
+</tr>
+</tbody>
+</table></div>
+<p>O que a tabela mostra:</p>
+<ul>
+<li><strong>1.º ano</strong>: até cerca de €39.400 faturados, todo o
+rendimento tributável cabe no teto de €29.542,15, e o IRS fica zero.
+Acima disso, só a parte que passa do teto é tributada.</li>
+<li><strong>2.º ao 4.º ano</strong>: 75% fica isento, então você paga
+mais ou menos um quarto do IRS normal, até o teto começar a pesar
+(rendimento tributável acima de €39.389,53, cerca de €52.500
+faturados).</li>
+<li><strong>A Segurança Social não muda.</strong> Com €30.000 por ano
+você continua pagando €4.494 de contribuições, com ou sem IRS
+Jovem.</li>
+<li>Com €15.000 e €20.000, o mínimo de existência (artigo 70.º) também
+pode reduzir o IRS sem IRS Jovem; a calculadora mostra um aviso quando
+isso pode acontecer.</li>
+</ul>
+<h2 id="como-usar-a-opção-na-calculadora">Como usar a opção na
+calculadora</h2>
+<ol type="1">
+<li>Abra a calculadora: <a href="/pt/">Português</a> ou <a
+href="/">English</a>.</li>
+<li>Digite quanto você fatura por ano e escolha a sua atividade.</li>
+<li>Em <strong>IRS Jovem (até 35 anos)</strong>, escolha o seu ano:
+<em>1.º ano</em>, <em>2.º ao 4.º ano</em>, <em>5.º ao 7.º ano</em> ou
+<em>8.º ao 10.º ano</em>. Deixe <em>Não se aplica</em> se você não tiver
+direito.</li>
+<li>O IRS, o “Sobra” e o “Guardar” se atualizam, e um aviso mostra
+quanto do rendimento tributável fica isento.</li>
+</ol>
+<p>Guarde menos, mas não pare de guardar: os clientes ainda podem reter
+23% durante o ano, e a Segurança Social é paga todo mês depois dos
+primeiros 12 meses.</p>
+<p><em>Informação geral, não é aconselhamento fiscal. Regras em vigor em
+dezembro de 2026.</em></p>
+
+<p><small>Informação geral, não é aconselhamento fiscal. Regras em vigor em dezembro de 2026. Confira sempre as fontes oficiais ou fale com um contador certificado em Portugal. Regras em vigor em dezembro de 2026.</small></p>
+</article>
+<section class="card book">
+<h2>Calcule os seus números</h2>
+<p>Digite quanto você fatura por ano e veja a Segurança Social, o IRS e quanto guardar.</p>
+<a class="btn" href="../../">Abrir a calculadora grátis</a>
+</section>
+<section class="card book">
+<h2>Quer o sistema inteiro explicado?</h2>
+<p>Esta calculadora vem do livro <b>Recibos Verdes em Portugal 2026</b>, escrito para brasileiros: NIF, NISS, abrir atividade, recibos verdes passo a passo, as armadilhas do IVA, um calendário mês a mês, exemplos completos e um dicionário Brasil–Portugal.</p>
+<a class="btn" href="https://www.amazon.com.br/dp/B0H3M5HPD7" rel="noopener">Ver o livro na Amazon</a>
+<p style="font-size:14px;margin-top:10px">Outras lojas Amazon: <a href="https://www.amazon.es/dp/B0H3M5HPD7" rel="noopener">amazon.es</a> · <a href="https://www.amazon.com/dp/B0H3M5HPD7?tag=recibosverdes-20" rel="sponsored noopener">amazon.com</a> · <a href="https://www.amazon.de/dp/B0H3M5HPD7" rel="noopener">amazon.de</a> · <a href="https://www.amazon.fr/dp/B0H3M5HPD7" rel="noopener">amazon.fr</a> · <a href="https://www.amazon.co.uk/dp/B0H3M5HPD7" rel="noopener">amazon.co.uk</a> · <a href="https://www.amazon.it/dp/B0H3M5HPD7" rel="noopener">amazon.it</a> · <a href="https://www.amazon.nl/dp/B0H3M5HPD7" rel="noopener">amazon.nl</a></p>
+<p style="margin-top:14px"><b>Planilha grátis:</b> esta calculadora, um registro de faturamento com avisos de IVA (€15.000/€18.750), o calendário de prazos e checklists. Excel, Numbers e Google Sheets, português + inglês.</p>
+<a class="btn" href="https://payhip.com/b/Hzfhd" rel="noopener">Baixar a planilha grátis</a>
+</section>
+<section class="card">
+<h2>Mais guias</h2>
+<ul><li><a href="../seguranca-social-2026/">Segurança Social a recibos verdes (2026)</a></li><li><a href="../taxas-irs-2026/">Taxas de IRS 2026: a nova tabela de novembro</a></li><li><a href="../isencao-iva-15000/">Isenção de IVA: €15.000 e a armadilha dos €18.750</a></li><li><a href="../retencao-na-fonte-23/">A retenção de 23% e como pedir a dispensa</a></li><li><a href="../calendario-fiscal-2026/">Calendário fiscal, mês a mês</a></li><li><a href="../quanto-guardar/">Quanto guardar de cada pagamento</a></li><li><a href="../primeiro-ano/">O primeiro ano a recibos verdes</a></li><li><a href="../abrir-atividade/">Como abrir atividade, passo a passo</a></li><li><a href="../passar-recibo-verde/">Como passar um recibo verde</a></li><li><a href="../irs-jovem/">IRS Jovem para autônomos</a></li><li><a href="../emprego-e-recibos-verdes/">Recibos verdes com um emprego</a></li><li><a href="../erros-comuns/">12 erros caros a evitar</a></li><li><a href="../clientes-estrangeiros/">Clientes estrangeiros</a></li><li><a href="../visto-nomade-digital-d8/">Visto de nômade digital (D8): renda e impostos</a></li><li><a href="../visto-d7-renda/">Visto D7: renda exigida e impostos</a></li><li><a href="../ifici-novo-rnh/">IFICI, o "novo RNH": vale para autônomos?</a></li><li><a href="../residencia-fiscal-183-dias/">Residência fiscal: a regra dos 183 dias</a></li><li><a href="../nif-para-estrangeiros/">Como tirar o NIF sendo estrangeiro</a></li><li><a href="../recibos-verdes-ou-empresa/">Recibos verdes ou empresa (Unipessoal Lda)?</a></li><li><a href="../seguranca-social-ue-a1/">Já contribui em outro país: A1 e acordo com o Brasil</a></li><li><a href="../salario-minimo-2026/">Salário mínimo 2026: €920 brutos, líquido e vistos</a></li><li><a href="../recibos-verdes-ou-salario/">Quanto faturar para igualar um salário</a></li><li><a href="../declaracao-trimestral-janeiro-2027/">Declaração trimestral da Segurança Social (jan. 2027)</a></li></ul>
+</section>
+<section id="loja" class="card" style="margin-top:24px"><h2>Kit Recibos Verdes (€5)</h2><p>Planilha em português: recibos, despesas, clientes, nota de cobrança e um painel com quanto guardar para IRS e Segurança Social. Excel, Google Sheets e Numbers.</p><p><a class="btn" href="https://payhip.com/b/0xqt7" rel="noopener">Ver o kit</a></p></section>
+<p id="aff" style="font-size:12px;color:#667085;margin-top:24px">Como associado da Amazon, recebo por compras qualificadas (links da amazon.com).</p>
+</main>
+</body>
+</html>

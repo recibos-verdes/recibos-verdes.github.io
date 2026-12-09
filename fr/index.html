@@ -31,6 +31,7 @@ h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:12px 0 10px;color:var(
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
 label{display:block;font-weight:600;margin:0 0 6px}
 input[type=number]{width:100%;font-size:22px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.opt input{margin-top:4px}
 fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:4px}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -43,7 +44,6 @@ fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom
 .card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
 h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculateur d’impôts pour indépendants au Portugal 2026 (recibos verdes)", "description": "Calculateur gratuit : combien vous payez de Sécurité sociale et d’IRS comme indépendant (recibos verdes) au Portugal en 2026, avec les nouveaux taux d’IRS de novembre 2026.", "url": "https://recibos-verdes.github.io/fr/", "inLanguage": "fr", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 </head>
 <body>
 <div class="band" aria-hidden="true"></div>
@@ -61,6 +61,8 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </fieldset>
 <label class="opt"><input id="first" type="checkbox"> <span>Je suis dans mes 12 premiers mois (pas encore de Sécurité sociale)</span></label>
 <label class="opt"><input id="exp" type="checkbox" checked> <span>Je classerai mes factures professionnelles dans e-fatura (couvre la règle des 15 %)</span></label>
+<label for="jovem" style="margin-top:14px">IRS Jovem (35 ans ou moins)</label>
+<select id="jovem"><option value="0">Non applicable</option><option value="1">1re année (100 % exonéré)</option><option value="2">2e à 4e année (75 %)</option><option value="5">5e à 7e année (50 %)</option><option value="8">8e à 10e année (25 %)</option></select>
 </section>
 
 <section class="card" aria-live="polite">
@@ -76,7 +78,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>Guides</h2>
-<ul><li><a href="salaire-net/"><b>Calculateur de salaire net (salariés)</b></a></li><li><a href="guides/securite-sociale-2026/">Sécurité sociale des indépendants (2026)</a></li><li><a href="guides/taux-irs-2026/">Taux d’IRS 2026 : le nouveau barème de novembre</a></li><li><a href="guides/franchise-tva-15000/">Franchise de TVA : 15 000 € et le piège des 18 750 €</a></li><li><a href="guides/combien-mettre-de-cote/">Combien mettre de côté sur chaque paiement</a></li><li><a href="guides/retenue-23/">La retenue de 23 % et comment en être dispensé</a></li><li><a href="guides/calendrier-fiscal-2026/">Calendrier fiscal, mois par mois</a></li><li><a href="guides/premiere-annee/">Votre première année en recibos verdes</a></li><li><a href="guides/declarer-activite/">Déclarer son activité, étape par étape</a></li><li><a href="guides/emettre-recibo-verde/">Émettre un recibo verde</a></li><li><a href="guides/irs-jovem/">IRS Jovem pour les indépendants</a></li><li><a href="guides/emploi-et-recibos-verdes/">Recibos verdes en plus d’un emploi</a></li><li><a href="guides/erreurs-courantes/">12 erreurs coûteuses à éviter</a></li><li><a href="guides/clients-etrangers/">Travailler pour des clients étrangers</a></li><li><a href="guides/recibos-verdes-ou-salaire/">Combien facturer pour égaler un salaire</a></li><li><a href="guides/salaire-minimum-2026/">Salaire minimum 2026 : 920 € brut, net et visas</a></li></ul>
+<ul><li><a href="guides/securite-sociale-2026/">Sécurité sociale des indépendants (2026)</a></li><li><a href="guides/taux-irs-2026/">Taux d’IRS 2026 : le nouveau barème de novembre</a></li><li><a href="guides/franchise-tva-15000/">Franchise de TVA : 15 000 € et le piège des 18 750 €</a></li><li><a href="guides/combien-mettre-de-cote/">Combien mettre de côté sur chaque paiement</a></li><li><a href="guides/retenue-23/">La retenue de 23 % et comment en être dispensé</a></li><li><a href="guides/calendrier-fiscal-2026/">Calendrier fiscal, mois par mois</a></li><li><a href="guides/premiere-annee/">Votre première année en recibos verdes</a></li><li><a href="guides/declarer-activite/">Déclarer son activité, étape par étape</a></li><li><a href="guides/emettre-recibo-verde/">Émettre un recibo verde</a></li><li><a href="guides/irs-jovem/">IRS Jovem pour les indépendants</a></li><li><a href="guides/emploi-et-recibos-verdes/">Recibos verdes en plus d’un emploi</a></li><li><a href="guides/erreurs-courantes/">12 erreurs coûteuses à éviter</a></li><li><a href="guides/clients-etrangers/">Travailler pour des clients étrangers</a></li><li><a href="guides/recibos-verdes-ou-salaire/">Combien facturer pour égaler un salaire</a></li><li><a href="guides/salaire-minimum-2026/">Salaire minimum 2026 : 920 € brut, net et visas</a></li></ul>
 </section>
 
 <section class="card book">
@@ -90,7 +92,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>Comment c’est calculé</h2>
-<ul><li>Sécurité sociale : 21,4 % de 70 % de vos revenus de services, payée chaque mois ; minimum 20 €, assiette maximale 6 445,56 € par mois (guide officiel 2026). Gratuite les 12 premiers mois.</li><li>IRS : régime simplifié. 75 % (ou 35 %) de ce que vous facturez est imposé, avec les taux 2026 de l’article 68 du Code de l’IRS (décret-loi 212/2026).</li><li>Règle des 15 % (article 31) : si 15 % de votre chiffre d’affaires dépasse 4 587,09 € ou votre Sécurité sociale, la différence est imposée sauf si vous classez des factures professionnelles.</li><li>Non inclus : déductions personnelles (santé, éducation, famille…), qui réduisent votre IRS réel ; IRS Jovem ; TVA ; impôts français ou d’autres pays.</li></ul>
+<ul><li>Sécurité sociale : 21,4 % de 70 % de vos revenus de services, payée chaque mois ; minimum 20 €, assiette maximale 6 445,56 € par mois (guide officiel 2026). Gratuite les 12 premiers mois.</li><li>IRS : régime simplifié. 75 % (ou 35 %) de ce que vous facturez est imposé, avec les taux 2026 de l’article 68 du Code de l’IRS (décret-loi 212/2026).</li><li>Règle des 15 % (article 31) : si 15 % de votre chiffre d’affaires dépasse 4 587,09 € ou votre Sécurité sociale, la différence est imposée sauf si vous classez des factures professionnelles.</li><li>IRS Jovem (article 12-B) : si vous choisissez une année, 100 %, 75 %, 50 % ou 25 % du revenu imposable est exonéré, jusqu’à 55 × IAS (29 542,15 €) par an ; la part exonérée compte toujours pour fixer le taux.</li><li>Non inclus : déductions personnelles (santé, éducation, famille…), qui réduisent votre IRS réel ; TVA ; impôts français ou d’autres pays.</li></ul>
 <p><small>Information générale, et non conseil fiscal. Règles en vigueur en décembre 2026. Vérifiez toujours les sources officielles ou consultez un expert-comptable certifié.</small></p>
 </section>
 <section id="loja" class="card" style="margin-top:24px"><h2>Freelancer Business Toolkit (7 €, en anglais)</h2><p>Factures, revenus, dépenses, clients et un tableau de bord avec combien mettre de côté pour les impôts. Excel, Google Sheets et Numbers.</p><p><a class="btn" href="https://payhip.com/b/S7yBH" rel="noopener">Voir le tableur</a></p></section>
@@ -99,20 +101,21 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="../calc.js"></script>
 <script>
 (function(){
-var T={"locale": "fr-FR", "r_ssm": "par mois", "r_year": "par an", "r_of": "de chaque paiement", "vat_exempt": "TVA : sous 15 000 € vous pouvez être exonéré (article 53 du Code de la TVA), si vos clients sont au Portugal et que vous n’exportez pas. Clients à l’étranger : vérifiez avec un comptable.", "vat_next": "TVA : dépasser 15 000 € cette année fait perdre la franchise au 1er janvier de l’année suivante (article 58). Prévoyez vos prix dès maintenant.", "vat_now": "TVA : au-delà de 18 750 € la franchise prend fin immédiatement, dès la facture qui dépasse le seuil (article 58). Parlez à un comptable.", "first_note": "12 premiers mois : pas de cotisations, mais continuez à épargner. Votre premier IRS arrive l’été suivant.", "gap_note": "La règle des 15 % a ajouté {gap} à votre revenu imposable faute de dépenses professionnelles classées.", "high_note": "Au-delà de 80 000 € de revenu imposable, d’autres règles non couvertes par ce calculateur peuvent s’appliquer.", "min_note": "Revenus modestes : pour les activités de l’article 151, le minimum d’existence (article 70 du Code de l’IRS) peut réduire votre IRS, jusqu’à zéro, en dessous d’environ 16 600 € par an. L’IRS affiché ici ne l’inclut pas.", "offer": "Suivez chaque paiement et mettez ces %s de côté automatiquement : <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>tableur Freelancer Business Toolkit (en anglais), 7 € →</b></a> <small>(NATAL40 = −40% · 31/12)</small>"};
+var T={"locale": "fr-FR", "r_ssm": "par mois", "r_year": "par an", "r_of": "de chaque paiement", "vat_exempt": "TVA : sous 15 000 € vous pouvez être exonéré (article 53 du Code de la TVA), si vos clients sont au Portugal et que vous n’exportez pas. Clients à l’étranger : vérifiez avec un comptable.", "vat_next": "TVA : dépasser 15 000 € cette année fait perdre la franchise au 1er janvier de l’année suivante (article 58). Prévoyez vos prix dès maintenant.", "vat_now": "TVA : au-delà de 18 750 € la franchise prend fin immédiatement, dès la facture qui dépasse le seuil (article 58). Parlez à un comptable.", "first_note": "12 premiers mois : pas de cotisations, mais continuez à épargner. Votre premier IRS arrive l’été suivant.", "gap_note": "La règle des 15 % a ajouté {gap} à votre revenu imposable faute de dépenses professionnelles classées.", "high_note": "Au-delà de 80 000 € de revenu imposable, d’autres règles non couvertes par ce calculateur peuvent s’appliquer.", "min_note": "Revenus modestes : pour les activités de l’article 151, le minimum d’existence (article 70 du Code de l’IRS) peut réduire votre IRS, jusqu’à zéro, en dessous d’environ 16 600 € par an. L’IRS affiché ici ne l’inclut pas.", "jovem_note": "IRS Jovem : {amt} de votre revenu imposable est exonéré ({pct}, maximum 29 542,15 € par an). La part exonérée compte toujours pour le taux. L’option se choisit chaque année dans la déclaration d’IRS.", "offer": "Suivez chaque paiement et mettez ces %s de côté automatiquement : <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>tableur Freelancer Business Toolkit (en anglais), 7 € →</b></a> <small>(NATAL40 = −40% · 31/12)</small>"};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
 function $(i){return document.getElementById(i)}
 function run(){
  var act=document.querySelector('input[name=act]:checked').value;
- var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked});
+ var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked,irsJovem:+$('jovem').value});
  $('ss').textContent=fm.format(r.ssYear); $('ssm').textContent=f2.format(r.ssMonthly)+' '+T.r_ssm;
  $('irs').textContent=fm.format(r.irs); $('net').textContent=fm.format(r.net);
  $('pct').textContent=pc.format(r.setAside); $('tot').textContent=fm.format(r.total)+' '+T.r_year;
  var n=[T['vat_'+(r.vat==='exempt'?'exempt':r.vat==='nextyear'?'next':'now')]];
  if($('first').checked) n.push(T.first_note);
  if(r.gap>0) n.push(T.gap_note.replace('{gap}',f2.format(r.gap)));
+ if(r.exempt>0) n.push(T.jovem_note.replace('{amt}',fm.format(r.exempt)).replace('{pct}',pc.format(r.jovemPct)));
  if(r.high) n.push(T.high_note);
  if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
@@ -120,6 +123,7 @@ function run(){
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }
 ['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});
+$('jovem').addEventListener('change',run);
 document.querySelectorAll('input[name=act]').forEach(function(e){e.addEventListener('change',run)});
 run();
 })();

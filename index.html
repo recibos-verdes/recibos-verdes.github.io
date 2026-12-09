@@ -32,6 +32,7 @@ h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:12px 0 10px;color:var(
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
 label{display:block;font-weight:600;margin:0 0 6px}
 input[type=number]{width:100%;font-size:22px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.opt input{margin-top:4px}
 fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:4px}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -44,7 +45,6 @@ fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom
 .card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
 h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Freelancer Tax Calculator Portugal 2026 (Recibos Verdes)", "description": "Free calculator: how much Social Security and IRS you pay as a freelancer (recibos verdes) in Portugal in 2026, with the new November 2026 IRS rates.", "url": "https://recibos-verdes.github.io/", "inLanguage": "en", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 </head>
 <body>
 <div class="band" aria-hidden="true"></div>
@@ -62,6 +62,8 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </fieldset>
 <label class="opt"><input id="first" type="checkbox"> <span>I am in my first 12 months (no Social Security yet)</span></label>
 <label class="opt"><input id="exp" type="checkbox" checked> <span>I will classify my business invoices in e-fatura (covers the 15% rule)</span></label>
+<label for="jovem" style="margin-top:14px">IRS Jovem (35 or younger)</label>
+<select id="jovem"><option value="0">Not applicable</option><option value="1">Year 1 (100% exempt)</option><option value="2">Years 2–4 (75%)</option><option value="5">Years 5–7 (50%)</option><option value="8">Years 8–10 (25%)</option></select>
 </section>
 
 <section class="card" aria-live="polite">
@@ -77,7 +79,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>Guides</h2>
-<ul><li><a href="guides/social-security-2026/">Social Security for freelancers (2026)</a></li><li><a href="guides/irs-rates-2026/">IRS rates 2026: the new November table</a></li><li><a href="guides/vat-exemption-15000/">VAT exemption: €15,000 and the €18,750 trap</a></li><li><a href="guides/withholding-23-percent/">The 23% withholding and how to be exempt</a></li><li><a href="guides/tax-calendar-2026/">Tax calendar, month by month</a></li><li><a href="guides/how-much-to-set-aside/">How much of each payment to set aside</a></li><li><a href="guides/first-year/">Your first year on recibos verdes</a></li><li><a href="guides/open-activity/">How to open activity, step by step</a></li><li><a href="guides/issue-recibo-verde/">How to issue a recibo verde</a></li><li><a href="guides/irs-jovem/">IRS Jovem for freelancers</a></li><li><a href="guides/job-and-recibos-verdes/">Recibos verdes with a full-time job</a></li><li><a href="guides/common-mistakes/">12 costly mistakes to avoid</a></li><li><a href="guides/foreign-clients/">Working for foreign clients</a></li><li><a href="guides/digital-nomad-visa-d8/">Digital nomad visa (D8): income and tax</a></li><li><a href="guides/d7-visa-income/">D7 visa: income needed and tax</a></li><li><a href="guides/ifici-nhr-2026/">IFICI, the "new NHR": does it apply to freelancers?</a></li><li><a href="guides/tax-residency-183-days/">Tax residency: the 183-day rule</a></li><li><a href="guides/nif-for-foreigners/">Getting a NIF as a foreigner</a></li><li><a href="guides/recibos-verdes-vs-company/">Recibos verdes or a company (Unipessoal Lda)?</a></li><li><a href="guides/eu-social-security-a1/">Insured in another EU country: the A1 certificate</a></li><li><a href="guides/minimum-wage-2026/">Minimum wage 2026: €920 gross, net and visas</a></li><li><a href="guides/freelance-rate-vs-salary/">How much to invoice to match a salary</a></li><li><a href="guides/quarterly-declaration-january-2027/">Quarterly Social Security declaration (Jan 2027)</a></li></ul>
+<ul><li><a href="guides/social-security-2026/">Social Security for freelancers (2026)</a></li><li><a href="guides/irs-rates-2026/">IRS rates 2026: the new November table</a></li><li><a href="guides/vat-exemption-15000/">VAT exemption: €15,000 and the €18,750 trap</a></li><li><a href="guides/withholding-23-percent/">The 23% withholding and how to be exempt</a></li><li><a href="guides/tax-calendar-2026/">Tax calendar, month by month</a></li><li><a href="guides/how-much-to-set-aside/">How much of each payment to set aside</a></li><li><a href="guides/first-year/">Your first year on recibos verdes</a></li><li><a href="guides/open-activity/">How to open activity, step by step</a></li><li><a href="guides/issue-recibo-verde/">How to issue a recibo verde</a></li><li><a href="guides/irs-jovem/">IRS Jovem for freelancers</a></li><li><a href="guides/job-and-recibos-verdes/">Recibos verdes with a full-time job</a></li><li><a href="guides/common-mistakes/">12 costly mistakes to avoid</a></li><li><a href="guides/foreign-clients/">Working for foreign clients</a></li><li><a href="guides/digital-nomad-visa-d8/">Digital nomad visa (D8): income and tax</a></li><li><a href="guides/d7-visa-income/">D7 visa: income needed and tax</a></li><li><a href="guides/ifici-nhr-2026/">IFICI, the "new NHR": does it apply to freelancers?</a></li><li><a href="guides/tax-residency-183-days/">Tax residency: the 183-day rule</a></li><li><a href="guides/nif-for-foreigners/">Getting a NIF as a foreigner</a></li><li><a href="guides/recibos-verdes-vs-company/">Recibos verdes or a company (Unipessoal Lda)?</a></li><li><a href="guides/eu-social-security-a1/">Insured in another EU country: the A1 certificate</a></li><li><a href="guides/minimum-wage-2026/">Minimum wage 2026: €920 gross, net and visas</a></li><li><a href="guides/freelance-rate-vs-salary/">How much to invoice to match a salary</a></li><li><a href="guides/quarterly-declaration-january-2027/">Quarterly Social Security declaration (Jan 2027)</a></li><li><a href="guides/irs-jovem-calculator/">IRS Jovem calculator (recibos verdes)</a></li><li><a href="guides/take-home-pay-table/">Freelancer take-home pay table 2026</a></li><li><a href="guides/d8-visa-income-after-tax/">D8 visa €3,680/month: net after tax</a></li></ul>
 </section>
 
 <section class="card book">
@@ -91,7 +93,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>How it is calculated</h2>
-<ul><li>Social Security: 21.4% of 70% of your service income, paid monthly; minimum €20, maximum base €6,445.56 a month (2026 official guide). Free during your first 12 months.</li><li>IRS: simplified regime. 75% (or 35%) of what you invoice is taxed, using the 2026 rates of article 68 of the IRS Code (Decree-Law 212/2026).</li><li>The 15% rule (article 31): if 15% of your invoicing is more than €4,587.09 or your Social Security, the difference is taxed unless you classify business invoices.</li><li>Not included: personal deductions (health, education, family…), which lower your real IRS; IRS Jovem; VAT; the Brazilian or other countries’ taxes.</li></ul>
+<ul><li>Social Security: 21.4% of 70% of your service income, paid monthly; minimum €20, maximum base €6,445.56 a month (2026 official guide). Free during your first 12 months.</li><li>IRS: simplified regime. 75% (or 35%) of what you invoice is taxed, using the 2026 rates of article 68 of the IRS Code (Decree-Law 212/2026).</li><li>The 15% rule (article 31): if 15% of your invoicing is more than €4,587.09 or your Social Security, the difference is taxed unless you classify business invoices.</li><li>IRS Jovem (article 12-B): if you choose a year, 100%, 75%, 50% or 25% of the taxable income is exempt, up to 55 × IAS (€29,542.15) a year; the exempt part still counts to set the rate.</li><li>Not included: personal deductions (health, education, family…), which lower your real IRS; VAT; the Brazilian or other countries’ taxes.</li></ul>
 <p><small>General information, not tax advice. Rules as of December 2026. Always check the official sources or ask a certified accountant.</small></p>
 </section>
 <section id="loja" class="card" style="margin-top:24px"><h2>Freelancer Business Toolkit (€7)</h2><p>Invoices, income, expenses, clients and a live dashboard with how much to set aside for tax. Excel, Google Sheets and Numbers.</p><p><a class="btn" href="https://payhip.com/b/S7yBH" rel="noopener">Get the spreadsheet</a></p></section>
@@ -100,20 +102,21 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="calc.js"></script>
 <script>
 (function(){
-var T={"locale": "en-GB", "r_ssm": "per month", "r_year": "per year", "r_of": "of each payment", "vat_exempt": "VAT: under €15,000 you can be exempt (article 53 of the VAT Code), if your clients are in Portugal and you do not export. Clients abroad: check with an accountant.", "vat_next": "VAT: over €15,000 this year means you lose the exemption from 1 January next year (article 58). Plan your prices now.", "vat_now": "VAT: over €18,750 the exemption ends immediately, from the invoice that crosses the limit (article 58). Talk to an accountant.", "first_note": "First 12 months: no contributions, but keep saving. Your first IRS bill arrives the following summer.", "gap_note": "The 15% rule added {gap} to your taxable income because no business expenses were classified.", "high_note": "Above €80,000 of taxable income other rules may apply that this calculator does not cover.", "min_note": "Low income: for article 151 activities, the minimum of existence (article 70 of the IRS Code) can reduce your IRS, possibly to zero, below about €16,600 a year. The IRS shown here does not include it.", "offer": "Track every payment and set aside that %s automatically: <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>Freelancer Business Toolkit spreadsheet, €7 →</b></a> <small>(NATAL40 = −40% · 31/12)</small>"};
+var T={"locale": "en-GB", "r_ssm": "per month", "r_year": "per year", "r_of": "of each payment", "vat_exempt": "VAT: under €15,000 you can be exempt (article 53 of the VAT Code), if your clients are in Portugal and you do not export. Clients abroad: check with an accountant.", "vat_next": "VAT: over €15,000 this year means you lose the exemption from 1 January next year (article 58). Plan your prices now.", "vat_now": "VAT: over €18,750 the exemption ends immediately, from the invoice that crosses the limit (article 58). Talk to an accountant.", "first_note": "First 12 months: no contributions, but keep saving. Your first IRS bill arrives the following summer.", "gap_note": "The 15% rule added {gap} to your taxable income because no business expenses were classified.", "high_note": "Above €80,000 of taxable income other rules may apply that this calculator does not cover.", "min_note": "Low income: for article 151 activities, the minimum of existence (article 70 of the IRS Code) can reduce your IRS, possibly to zero, below about €16,600 a year. The IRS shown here does not include it.", "jovem_note": "IRS Jovem: {amt} of your taxable income is exempt ({pct}, maximum €29,542.15 a year). The exempt part still counts for the rate. You choose it on your IRS return each year.", "offer": "Track every payment and set aside that %s automatically: <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>Freelancer Business Toolkit spreadsheet, €7 →</b></a> <small>(NATAL40 = −40% · 31/12)</small>"};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
 function $(i){return document.getElementById(i)}
 function run(){
  var act=document.querySelector('input[name=act]:checked').value;
- var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked});
+ var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked,irsJovem:+$('jovem').value});
  $('ss').textContent=fm.format(r.ssYear); $('ssm').textContent=f2.format(r.ssMonthly)+' '+T.r_ssm;
  $('irs').textContent=fm.format(r.irs); $('net').textContent=fm.format(r.net);
  $('pct').textContent=pc.format(r.setAside); $('tot').textContent=fm.format(r.total)+' '+T.r_year;
  var n=[T['vat_'+(r.vat==='exempt'?'exempt':r.vat==='nextyear'?'next':'now')]];
  if($('first').checked) n.push(T.first_note);
  if(r.gap>0) n.push(T.gap_note.replace('{gap}',f2.format(r.gap)));
+ if(r.exempt>0) n.push(T.jovem_note.replace('{amt}',fm.format(r.exempt)).replace('{pct}',pc.format(r.jovemPct)));
  if(r.high) n.push(T.high_note);
  if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
@@ -121,6 +124,7 @@ function run(){
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }
 ['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});
+$('jovem').addEventListener('change',run);
 document.querySelectorAll('input[name=act]').forEach(function(e){e.addEventListener('change',run)});
 run();
 })();

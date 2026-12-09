@@ -7,6 +7,13 @@
   var SS_REL = 0.70;          // relevant income for services
   var SS_MIN = 20;            // minimum monthly contribution
   var SS_MAX_BASE = 12 * IAS; // 6,445.56 / month
+  // IRS Jovem (art. 12-B CIRS, Law 45-A/2024): exempt share by year of the regime, capped at 55 x IAS a year
+  var JOVEM_CAP = 55 * IAS;   // 29,542.15
+  function jovemPct(y) {
+    y = +y || 0;
+    if (y < 1 || y > 10) return 0;
+    return y === 1 ? 1 : y <= 4 ? 0.75 : y <= 7 ? 0.5 : 0.25;
+  }
   // art. 68 CIRS, DL 212/2026: [upper limit, normal rate, average rate]
   var BR = [
     [8342, 0.122, 0.122], [12587, 0.152, 0.13212], [17838, 0.207, 0.15416],
@@ -35,7 +42,13 @@
     var gap = 0;
     if (!o.expensesCovered) gap = Math.max(0, 0.15 * gross - Math.max(DED, ssYear));
     taxable += gap;
+    // IRS Jovem: part of the category B taxable income is exempt; the exempt part still counts
+    // to determine the rate (englobamento para determinação da taxa), so the average rate of the
+    // whole taxable income is applied to the part that is not exempt.
+    var jPct = jovemPct(o.irsJovem);
+    var exempt = Math.min(taxable * jPct, JOVEM_CAP);
     var tax = irs(taxable);
+    if (exempt > 0) tax = taxable > 0 ? tax * (taxable - exempt) / taxable : 0;
     var vat;
     if (gross <= 15000) vat = 'exempt';
     else if (gross <= 18750) vat = 'nextyear';
@@ -43,6 +56,7 @@
     var total = ssYear + tax;
     return {
       gross: gross, ssMonthly: r2(ssMonthly), ssYear: r2(ssYear), taxable: r2(taxable), gap: r2(gap),
+      jovemPct: jPct, exempt: r2(exempt),
       irs: r2(tax), net: r2(gross - total), total: r2(total),
       setAside: gross > 0 ? total / gross : 0, vat: vat, high: taxable > 80000
     };

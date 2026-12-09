@@ -31,6 +31,7 @@ h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:12px 0 10px;color:var(
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
 label{display:block;font-weight:600;margin:0 0 6px}
 input[type=number]{width:100%;font-size:22px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.opt input{margin-top:4px}
 fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:4px}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -43,7 +44,6 @@ fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom
 .card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
 h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Belastingcalculator voor zzp'ers in Portugal 2026 (recibos verdes)", "description": "Gratis rekentool: hoeveel sociale zekerheid en IRS je betaalt als zzp'er (recibos verdes) in Portugal in 2026, met de nieuwe IRS-tarieven van november 2026.", "url": "https://recibos-verdes.github.io/nl/", "inLanguage": "nl", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 </head>
 <body>
 <div class="band" aria-hidden="true"></div>
@@ -61,6 +61,8 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </fieldset>
 <label class="opt"><input id="first" type="checkbox"> <span>Ik zit in mijn eerste 12 maanden (nog geen sociale zekerheid)</span></label>
 <label class="opt"><input id="exp" type="checkbox" checked> <span>Ik classificeer mijn zakelijke facturen in e-fatura (dekt de 15%-regel)</span></label>
+<label for="jovem" style="margin-top:14px">IRS Jovem (35 jaar of jonger)</label>
+<select id="jovem"><option value="0">Niet van toepassing</option><option value="1">Jaar 1 (100% vrijgesteld)</option><option value="2">Jaren 2–4 (75%)</option><option value="5">Jaren 5–7 (50%)</option><option value="8">Jaren 8–10 (25%)</option></select>
 </section>
 
 <section class="card" aria-live="polite">
@@ -76,7 +78,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>Gidsen</h2>
-<ul><li><a href="nettosalaris/"><b>Netto salaris berekenen (loondienst)</b></a></li><li><a href="gidsen/sociale-zekerheid-2026/">Sociale zekerheid voor zzp'ers (2026)</a></li><li><a href="gidsen/irs-tarieven-2026/">IRS-tarieven 2026: de nieuwe tabel van november</a></li><li><a href="gidsen/btw-vrijstelling-15000/">Btw-vrijstelling: € 15.000 en de valkuil van € 18.750</a></li><li><a href="gidsen/hoeveel-opzijzetten/">Hoeveel je van elke betaling opzijzet</a></li><li><a href="gidsen/activiteit-openen/">Je activiteit openen, stap voor stap</a></li><li><a href="gidsen/buitenlandse-klanten/">Werken voor buitenlandse klanten</a></li><li><a href="gidsen/recibos-verdes-of-salaris/">Hoeveel factureren om een salaris te evenaren</a></li><li><a href="gidsen/minimumloon-2026/">Minimumloon 2026: € 920 bruto, netto en visa</a></li></ul>
+<ul><li><a href="gidsen/sociale-zekerheid-2026/">Sociale zekerheid voor zzp'ers (2026)</a></li><li><a href="gidsen/irs-tarieven-2026/">IRS-tarieven 2026: de nieuwe tabel van november</a></li><li><a href="gidsen/btw-vrijstelling-15000/">Btw-vrijstelling: € 15.000 en de valkuil van € 18.750</a></li><li><a href="gidsen/hoeveel-opzijzetten/">Hoeveel je van elke betaling opzijzet</a></li><li><a href="gidsen/activiteit-openen/">Je activiteit openen, stap voor stap</a></li><li><a href="gidsen/buitenlandse-klanten/">Werken voor buitenlandse klanten</a></li><li><a href="gidsen/recibos-verdes-of-salaris/">Hoeveel factureren om een salaris te evenaren</a></li><li><a href="gidsen/minimumloon-2026/">Minimumloon 2026: € 920 bruto, netto en visa</a></li></ul>
 </section>
 
 <section class="card book">
@@ -90,7 +92,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>Hoe het wordt berekend</h2>
-<ul><li>Sociale zekerheid: 21,4% van 70% van je inkomen uit diensten, elke maand betaald; minimum € 20, maximale grondslag € 6.445,56 per maand (officiële gids 2026). Gratis in de eerste 12 maanden.</li><li>IRS: vereenvoudigd regime. 75% (of 35%) van wat je factureert wordt belast, met de tarieven 2026 van artikel 68 van de IRS-wet (Decreet-wet 212/2026).</li><li>15%-regel (artikel 31): is 15% van je omzet hoger dan € 4.587,09 of je premies, dan wordt het verschil belast tenzij je zakelijke facturen classificeert.</li><li>Niet inbegrepen: persoonlijke aftrekposten (gezondheid, onderwijs, gezin…), die je echte IRS verlagen; IRS Jovem; btw; belastingen in Nederland, België of andere landen.</li></ul>
+<ul><li>Sociale zekerheid: 21,4% van 70% van je inkomen uit diensten, elke maand betaald; minimum € 20, maximale grondslag € 6.445,56 per maand (officiële gids 2026). Gratis in de eerste 12 maanden.</li><li>IRS: vereenvoudigd regime. 75% (of 35%) van wat je factureert wordt belast, met de tarieven 2026 van artikel 68 van de IRS-wet (Decreet-wet 212/2026).</li><li>15%-regel (artikel 31): is 15% van je omzet hoger dan € 4.587,09 of je premies, dan wordt het verschil belast tenzij je zakelijke facturen classificeert.</li><li>IRS Jovem (artikel 12-B): als je een jaar kiest, is 100%, 75%, 50% of 25% van het belastbaar inkomen vrijgesteld, tot 55 × IAS (€ 29.542,15) per jaar; het vrijgestelde deel telt nog mee voor het tarief.</li><li>Niet inbegrepen: persoonlijke aftrekposten (gezondheid, onderwijs, gezin…), die je echte IRS verlagen; btw; belastingen in Nederland, België of andere landen.</li></ul>
 <p><small>Algemene informatie, geen belastingadvies. Regels per december 2026. Controleer altijd de officiële bronnen of vraag een erkende boekhouder.</small></p>
 </section>
 <section id="loja" class="card" style="margin-top:24px"><h2>Freelancer Business Toolkit (€ 7, in het Engels)</h2><p>Facturen, inkomsten, uitgaven, klanten en een dashboard met hoeveel je opzij moet zetten voor belasting. Excel, Google Sheets en Numbers.</p><p><a class="btn" href="https://payhip.com/b/S7yBH" rel="noopener">Bekijk de spreadsheet</a></p></section>
@@ -99,20 +101,21 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="../calc.js"></script>
 <script>
 (function(){
-var T={"locale": "nl-NL", "r_ssm": "per maand", "r_year": "per jaar", "r_of": "van elke betaling", "vat_exempt": "Btw: onder € 15.000 kun je vrijgesteld zijn (artikel 53 van de btw-wet), als je klanten in Portugal zitten en je niet uitvoert. Klanten in het buitenland: vraag het een boekhouder.", "vat_next": "Btw: dit jaar boven € 15.000 komen betekent dat je de vrijstelling verliest op 1 januari van het volgende jaar (artikel 58). Plan je prijzen nu al.", "vat_now": "Btw: boven € 18.750 eindigt de vrijstelling direct, vanaf de factuur die de grens overschrijdt (artikel 58). Praat met een boekhouder.", "first_note": "Eerste 12 maanden: geen premie, maar blijf sparen. Je eerste IRS-aanslag komt de volgende zomer.", "gap_note": "De 15%-regel heeft {gap} bij je belastbaar inkomen opgeteld omdat er geen zakelijke kosten zijn geclassificeerd.", "high_note": "Boven € 80.000 belastbaar inkomen kunnen andere regels gelden die deze rekentool niet dekt.", "min_note": "Laag inkomen: bij activiteiten van artikel 151 kan het bestaansminimum (artikel 70 van de IRS-wet) je IRS verlagen, tot nul, onder ongeveer € 16.600 per jaar. De IRS hier houdt daar geen rekening mee.", "offer": "Houd elke betaling bij en zet die %s automatisch opzij: <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>spreadsheet Freelancer Business Toolkit (in het Engels), € 7 →</b></a> <small>(NATAL40 = −40% · 31/12)</small>"};
+var T={"locale": "nl-NL", "r_ssm": "per maand", "r_year": "per jaar", "r_of": "van elke betaling", "vat_exempt": "Btw: onder € 15.000 kun je vrijgesteld zijn (artikel 53 van de btw-wet), als je klanten in Portugal zitten en je niet uitvoert. Klanten in het buitenland: vraag het een boekhouder.", "vat_next": "Btw: dit jaar boven € 15.000 komen betekent dat je de vrijstelling verliest op 1 januari van het volgende jaar (artikel 58). Plan je prijzen nu al.", "vat_now": "Btw: boven € 18.750 eindigt de vrijstelling direct, vanaf de factuur die de grens overschrijdt (artikel 58). Praat met een boekhouder.", "first_note": "Eerste 12 maanden: geen premie, maar blijf sparen. Je eerste IRS-aanslag komt de volgende zomer.", "gap_note": "De 15%-regel heeft {gap} bij je belastbaar inkomen opgeteld omdat er geen zakelijke kosten zijn geclassificeerd.", "high_note": "Boven € 80.000 belastbaar inkomen kunnen andere regels gelden die deze rekentool niet dekt.", "min_note": "Laag inkomen: bij activiteiten van artikel 151 kan het bestaansminimum (artikel 70 van de IRS-wet) je IRS verlagen, tot nul, onder ongeveer € 16.600 per jaar. De IRS hier houdt daar geen rekening mee.", "jovem_note": "IRS Jovem: {amt} van je belastbaar inkomen is vrijgesteld ({pct}, maximaal € 29.542,15 per jaar). Het vrijgestelde deel telt nog mee voor het tarief. Je kiest de optie elk jaar in je IRS-aangifte.", "offer": "Houd elke betaling bij en zet die %s automatisch opzij: <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>spreadsheet Freelancer Business Toolkit (in het Engels), € 7 →</b></a> <small>(NATAL40 = −40% · 31/12)</small>"};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
 function $(i){return document.getElementById(i)}
 function run(){
  var act=document.querySelector('input[name=act]:checked').value;
- var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked});
+ var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked,irsJovem:+$('jovem').value});
  $('ss').textContent=fm.format(r.ssYear); $('ssm').textContent=f2.format(r.ssMonthly)+' '+T.r_ssm;
  $('irs').textContent=fm.format(r.irs); $('net').textContent=fm.format(r.net);
  $('pct').textContent=pc.format(r.setAside); $('tot').textContent=fm.format(r.total)+' '+T.r_year;
  var n=[T['vat_'+(r.vat==='exempt'?'exempt':r.vat==='nextyear'?'next':'now')]];
  if($('first').checked) n.push(T.first_note);
  if(r.gap>0) n.push(T.gap_note.replace('{gap}',f2.format(r.gap)));
+ if(r.exempt>0) n.push(T.jovem_note.replace('{amt}',fm.format(r.exempt)).replace('{pct}',pc.format(r.jovemPct)));
  if(r.high) n.push(T.high_note);
  if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
@@ -120,6 +123,7 @@ function run(){
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }
 ['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});
+$('jovem').addEventListener('change',run);
 document.querySelectorAll('input[name=act]').forEach(function(e){e.addEventListener('change',run)});
 run();
 })();

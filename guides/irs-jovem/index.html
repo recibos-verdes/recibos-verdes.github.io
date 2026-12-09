@@ -30,6 +30,7 @@ h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:12px 0 10px;color:var(
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
 label{display:block;font-weight:600;margin:0 0 6px}
 input[type=number]{width:100%;font-size:22px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.opt input{margin-top:4px}
 fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:4px}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -45,7 +46,6 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 article h2{margin-top:28px;color:var(--navy)}article table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
 article th,article td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}article th{background:var(--bg)}
 .tw{overflow-x:auto}.crumb{font-size:14px;display:flex;justify-content:space-between}.crumb a{color:var(--blue)}</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "IRS Jovem for freelancers (2026)", "description": "How IRS Jovem works for recibos verdes: who qualifies (35 or younger), the 100/75/50/25% exemption over 10 years, the €29,542.15 cap, and what it does not change.", "inLanguage": "en", "dateModified": "2026-12-08", "mainEntityOfPage": "https://recibos-verdes.github.io/guides/irs-jovem/", "author": {"@type": "Person", "name": "Francisco Pereira"}, "publisher": {"@type": "Organization", "name": "Recibos Verdes Calculator", "url": "https://recibos-verdes.github.io/"}}</script>
 </head>
 <body>
 <div class="band" aria-hidden="true"></div>
@@ -125,8 +125,10 @@ exemption.</li>
 €8,204.02. With IRS Jovem, 75% of the income is exempt, up to the
 €29,542.15 cap, so IRS falls dramatically. Social Security (€7,190.40 a
 year) stays the same.</p>
-<p>Note: the calculator on this site does not apply IRS Jovem, so its
-IRS figure is the “without IRS Jovem” amount.</p>
+<p>Note: the calculator on this site now has an IRS Jovem option: pick
+your year and it shows the exempt amount and the IRS after the
+exemption. See also the <a href="../irs-jovem-calculator/">IRS Jovem
+calculator page</a>.</p>
 
 <p><small>General information, not tax advice. Rules as of December 2026. Always check the official sources or ask a certified accountant. Rules as of December 2026.</small></p>
 </article>
@@ -145,7 +147,7 @@ IRS figure is the “without IRS Jovem” amount.</p>
 </section>
 <section class="card">
 <h2>More guides</h2>
-<ul><li><a href="../social-security-2026/">Social Security for freelancers (2026)</a></li><li><a href="../irs-rates-2026/">IRS rates 2026: the new November table</a></li><li><a href="../vat-exemption-15000/">VAT exemption: €15,000 and the €18,750 trap</a></li><li><a href="../withholding-23-percent/">The 23% withholding and how to be exempt</a></li><li><a href="../tax-calendar-2026/">Tax calendar, month by month</a></li><li><a href="../how-much-to-set-aside/">How much of each payment to set aside</a></li><li><a href="../first-year/">Your first year on recibos verdes</a></li><li><a href="../open-activity/">How to open activity, step by step</a></li><li><a href="../issue-recibo-verde/">How to issue a recibo verde</a></li><li><a href="../job-and-recibos-verdes/">Recibos verdes with a full-time job</a></li><li><a href="../common-mistakes/">12 costly mistakes to avoid</a></li><li><a href="../foreign-clients/">Working for foreign clients</a></li><li><a href="../digital-nomad-visa-d8/">Digital nomad visa (D8): income and tax</a></li><li><a href="../d7-visa-income/">D7 visa: income needed and tax</a></li><li><a href="../ifici-nhr-2026/">IFICI, the "new NHR": does it apply to freelancers?</a></li><li><a href="../tax-residency-183-days/">Tax residency: the 183-day rule</a></li><li><a href="../nif-for-foreigners/">Getting a NIF as a foreigner</a></li><li><a href="../recibos-verdes-vs-company/">Recibos verdes or a company (Unipessoal Lda)?</a></li><li><a href="../eu-social-security-a1/">Insured in another EU country: the A1 certificate</a></li><li><a href="../minimum-wage-2026/">Minimum wage 2026: €920 gross, net and visas</a></li><li><a href="../freelance-rate-vs-salary/">How much to invoice to match a salary</a></li><li><a href="../quarterly-declaration-january-2027/">Quarterly Social Security declaration (Jan 2027)</a></li></ul>
+<ul><li><a href="../social-security-2026/">Social Security for freelancers (2026)</a></li><li><a href="../irs-rates-2026/">IRS rates 2026: the new November table</a></li><li><a href="../vat-exemption-15000/">VAT exemption: €15,000 and the €18,750 trap</a></li><li><a href="../withholding-23-percent/">The 23% withholding and how to be exempt</a></li><li><a href="../tax-calendar-2026/">Tax calendar, month by month</a></li><li><a href="../how-much-to-set-aside/">How much of each payment to set aside</a></li><li><a href="../first-year/">Your first year on recibos verdes</a></li><li><a href="../open-activity/">How to open activity, step by step</a></li><li><a href="../issue-recibo-verde/">How to issue a recibo verde</a></li><li><a href="../job-and-recibos-verdes/">Recibos verdes with a full-time job</a></li><li><a href="../common-mistakes/">12 costly mistakes to avoid</a></li><li><a href="../foreign-clients/">Working for foreign clients</a></li><li><a href="../digital-nomad-visa-d8/">Digital nomad visa (D8): income and tax</a></li><li><a href="../d7-visa-income/">D7 visa: income needed and tax</a></li><li><a href="../ifici-nhr-2026/">IFICI, the "new NHR": does it apply to freelancers?</a></li><li><a href="../tax-residency-183-days/">Tax residency: the 183-day rule</a></li><li><a href="../nif-for-foreigners/">Getting a NIF as a foreigner</a></li><li><a href="../recibos-verdes-vs-company/">Recibos verdes or a company (Unipessoal Lda)?</a></li><li><a href="../eu-social-security-a1/">Insured in another EU country: the A1 certificate</a></li><li><a href="../minimum-wage-2026/">Minimum wage 2026: €920 gross, net and visas</a></li><li><a href="../freelance-rate-vs-salary/">How much to invoice to match a salary</a></li><li><a href="../quarterly-declaration-january-2027/">Quarterly Social Security declaration (Jan 2027)</a></li><li><a href="../irs-jovem-calculator/">IRS Jovem calculator (recibos verdes)</a></li><li><a href="../take-home-pay-table/">Freelancer take-home pay table 2026</a></li><li><a href="../d8-visa-income-after-tax/">D8 visa €3,680/month: net after tax</a></li></ul>
 </section>
 <section id="loja" class="card" style="margin-top:24px"><h2>Freelancer Business Toolkit (€7)</h2><p>Invoices, income, expenses, clients and a live dashboard with how much to set aside for tax. Excel, Google Sheets and Numbers.</p><p><a class="btn" href="https://payhip.com/b/S7yBH" rel="noopener">Get the spreadsheet</a></p></section>
 <p id="aff" style="font-size:12px;color:#667085;margin-top:24px">As an Amazon Associate I earn from qualifying purchases (amazon.com links).</p>

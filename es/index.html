@@ -31,6 +31,7 @@ h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:12px 0 10px;color:var(
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
 label{display:block;font-weight:600;margin:0 0 6px}
 input[type=number]{width:100%;font-size:22px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.opt input{margin-top:4px}
 fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:4px}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -43,7 +44,6 @@ fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom
 .card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
 h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de impuestos para autónomos en Portugal 2026 (recibos verdes)", "description": "Calculadora gratis: cuánto pagas de Seguridad Social e IRS como autónomo (recibos verdes) en Portugal en 2026, con los nuevos tipos del IRS de noviembre de 2026.", "url": "https://recibos-verdes.github.io/es/", "inLanguage": "es", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 </head>
 <body>
 <div class="band" aria-hidden="true"></div>
@@ -61,6 +61,8 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </fieldset>
 <label class="opt"><input id="first" type="checkbox"> <span>Estoy en mis primeros 12 meses (todavía sin Seguridad Social)</span></label>
 <label class="opt"><input id="exp" type="checkbox" checked> <span>Clasificaré mis facturas profesionales en e-fatura (cubre la regla del 15%)</span></label>
+<label for="jovem" style="margin-top:14px">IRS Jovem (35 años o menos)</label>
+<select id="jovem"><option value="0">No aplicable</option><option value="1">Año 1 (100% exento)</option><option value="2">Años 2–4 (75%)</option><option value="5">Años 5–7 (50%)</option><option value="8">Años 8–10 (25%)</option></select>
 </section>
 
 <section class="card" aria-live="polite">
@@ -76,7 +78,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>Guías</h2>
-<ul><li><a href="salario-neto/"><b>Calculadora de salario neto (trabajo por cuenta ajena)</b></a></li><li><a href="guias/seguridad-social-2026/">Seguridad Social para autónomos (2026)</a></li><li><a href="guias/tipos-irs-2026/">Tipos del IRS 2026: la nueva tabla de noviembre</a></li><li><a href="guias/exencion-iva-15000/">Exención de IVA: 15.000 € y la trampa de los 18.750 €</a></li><li><a href="guias/cuanto-apartar/">Cuánto apartar de cada pago</a></li><li><a href="guias/retencion-23/">La retención del 23% y cómo evitarla</a></li><li><a href="guias/calendario-fiscal-2026/">Calendario fiscal, mes a mes</a></li><li><a href="guias/primer-ano/">Tu primer año con recibos verdes</a></li><li><a href="guias/alta-actividad/">Cómo darte de alta, paso a paso</a></li><li><a href="guias/emitir-recibo-verde/">Cómo emitir un recibo verde</a></li><li><a href="guias/irs-jovem/">IRS Jovem para autónomos</a></li><li><a href="guias/empleo-y-recibos-verdes/">Recibos verdes además de un empleo</a></li><li><a href="guias/errores-comunes/">12 errores caros que evitar</a></li><li><a href="guias/clientes-extranjeros/">Trabajar para clientes extranjeros</a></li><li><a href="guias/recibos-verdes-o-salario/">Cuánto facturar para igualar un salario</a></li><li><a href="guias/salario-minimo-2026/">Salario mínimo 2026: 920 € brutos, neto y visados</a></li></ul>
+<ul><li><a href="guias/seguridad-social-2026/">Seguridad Social para autónomos (2026)</a></li><li><a href="guias/tipos-irs-2026/">Tipos del IRS 2026: la nueva tabla de noviembre</a></li><li><a href="guias/exencion-iva-15000/">Exención de IVA: 15.000 € y la trampa de los 18.750 €</a></li><li><a href="guias/cuanto-apartar/">Cuánto apartar de cada pago</a></li><li><a href="guias/retencion-23/">La retención del 23% y cómo evitarla</a></li><li><a href="guias/calendario-fiscal-2026/">Calendario fiscal, mes a mes</a></li><li><a href="guias/primer-ano/">Tu primer año con recibos verdes</a></li><li><a href="guias/alta-actividad/">Cómo darte de alta, paso a paso</a></li><li><a href="guias/emitir-recibo-verde/">Cómo emitir un recibo verde</a></li><li><a href="guias/irs-jovem/">IRS Jovem para autónomos</a></li><li><a href="guias/empleo-y-recibos-verdes/">Recibos verdes además de un empleo</a></li><li><a href="guias/errores-comunes/">12 errores caros que evitar</a></li><li><a href="guias/clientes-extranjeros/">Trabajar para clientes extranjeros</a></li><li><a href="guias/recibos-verdes-o-salario/">Cuánto facturar para igualar un salario</a></li><li><a href="guias/salario-minimo-2026/">Salario mínimo 2026: 920 € brutos, neto y visados</a></li></ul>
 </section>
 
 <section class="card book">
@@ -90,7 +92,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>Cómo se calcula</h2>
-<ul><li>Seguridad Social: 21,4% del 70% de tus ingresos por servicios, pagado cada mes; mínimo 20 €, base máxima 6.445,56 € al mes (guía oficial de 2026). Gratis los primeros 12 meses.</li><li>IRS: régimen simplificado. Tributa el 75% (o el 35%) de lo que facturas, con los tipos de 2026 del artículo 68 del Código del IRS (Decreto-ley 212/2026).</li><li>Regla del 15% (artículo 31): si el 15% de lo facturado supera 4.587,09 € o tu Seguridad Social, la diferencia tributa salvo que clasifiques facturas profesionales.</li><li>No incluye: deducciones personales (salud, educación, familia…), que reducen tu IRS real; IRS Jovem; IVA; impuestos de España u otros países.</li></ul>
+<ul><li>Seguridad Social: 21,4% del 70% de tus ingresos por servicios, pagado cada mes; mínimo 20 €, base máxima 6.445,56 € al mes (guía oficial de 2026). Gratis los primeros 12 meses.</li><li>IRS: régimen simplificado. Tributa el 75% (o el 35%) de lo que facturas, con los tipos de 2026 del artículo 68 del Código del IRS (Decreto-ley 212/2026).</li><li>Regla del 15% (artículo 31): si el 15% de lo facturado supera 4.587,09 € o tu Seguridad Social, la diferencia tributa salvo que clasifiques facturas profesionales.</li><li>IRS Jovem (artículo 12-B): si eliges un año, el 100%, 75%, 50% o 25% de la base imponible queda exento, hasta 55 × IAS (29.542,15 €) al año; la parte exenta sigue contando para fijar el tipo.</li><li>No incluye: deducciones personales (salud, educación, familia…), que reducen tu IRS real; IVA; impuestos de España u otros países.</li></ul>
 <p><small>Información general, no asesoramiento fiscal. Normas vigentes en diciembre de 2026. Comprueba siempre las fuentes oficiales o consulta a un contable certificado.</small></p>
 </section>
 <section id="loja" class="card" style="margin-top:24px"><h2>Freelancer Business Toolkit (7 €, en inglés)</h2><p>Facturas, ingresos, gastos, clientes y un panel con cuánto apartar para impuestos. Excel, Google Sheets y Numbers.</p><p><a class="btn" href="https://payhip.com/b/S7yBH" rel="noopener">Ver la hoja de cálculo</a></p></section>
@@ -99,20 +101,21 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="../calc.js"></script>
 <script>
 (function(){
-var T={"locale": "es-ES", "r_ssm": "al mes", "r_year": "al año", "r_of": "de cada pago", "vat_exempt": "IVA: por debajo de 15.000 € puedes estar exento (artículo 53 del Código del IVA), si tus clientes están en Portugal y no exportas. Clientes en el extranjero: consúltalo con un contable.", "vat_next": "IVA: superar 15.000 € este año significa perder la exención desde el 1 de enero del año siguiente (artículo 58). Planifica ya tus precios.", "vat_now": "IVA: por encima de 18.750 € la exención termina de inmediato, desde la factura que supera el límite (artículo 58). Habla con un contable.", "first_note": "Primeros 12 meses: sin cotizaciones, pero sigue ahorrando. Tu primera factura del IRS llega el verano siguiente.", "gap_note": "La regla del 15% ha sumado {gap} a tu base imponible porque no hay gastos profesionales clasificados.", "high_note": "Por encima de 80.000 € de base imponible pueden aplicarse otras normas que esta calculadora no cubre.", "min_note": "Ingresos bajos: en las actividades del artículo 151, el mínimo de existencia (artículo 70 del Código del IRS) puede reducir su IRS, incluso a cero, por debajo de unos 16.600 € al año. El IRS mostrado aquí no lo incluye.", "offer": "Registra cada pago y aparta ese %s automáticamente: <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>hoja de cálculo Freelancer Business Toolkit (en inglés), 7 € →</b></a> <small>(NATAL40 = −40% · 31/12)</small>"};
+var T={"locale": "es-ES", "r_ssm": "al mes", "r_year": "al año", "r_of": "de cada pago", "vat_exempt": "IVA: por debajo de 15.000 € puedes estar exento (artículo 53 del Código del IVA), si tus clientes están en Portugal y no exportas. Clientes en el extranjero: consúltalo con un contable.", "vat_next": "IVA: superar 15.000 € este año significa perder la exención desde el 1 de enero del año siguiente (artículo 58). Planifica ya tus precios.", "vat_now": "IVA: por encima de 18.750 € la exención termina de inmediato, desde la factura que supera el límite (artículo 58). Habla con un contable.", "first_note": "Primeros 12 meses: sin cotizaciones, pero sigue ahorrando. Tu primera factura del IRS llega el verano siguiente.", "gap_note": "La regla del 15% ha sumado {gap} a tu base imponible porque no hay gastos profesionales clasificados.", "high_note": "Por encima de 80.000 € de base imponible pueden aplicarse otras normas que esta calculadora no cubre.", "min_note": "Ingresos bajos: en las actividades del artículo 151, el mínimo de existencia (artículo 70 del Código del IRS) puede reducir su IRS, incluso a cero, por debajo de unos 16.600 € al año. El IRS mostrado aquí no lo incluye.", "jovem_note": "IRS Jovem: {amt} de tu base imponible queda exento ({pct}, máximo 29.542,15 € al año). La parte exenta sigue contando para el tipo. Se elige en la declaración del IRS cada año.", "offer": "Registra cada pago y aparta ese %s automáticamente: <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>hoja de cálculo Freelancer Business Toolkit (en inglés), 7 € →</b></a> <small>(NATAL40 = −40% · 31/12)</small>"};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
 function $(i){return document.getElementById(i)}
 function run(){
  var act=document.querySelector('input[name=act]:checked').value;
- var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked});
+ var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked,irsJovem:+$('jovem').value});
  $('ss').textContent=fm.format(r.ssYear); $('ssm').textContent=f2.format(r.ssMonthly)+' '+T.r_ssm;
  $('irs').textContent=fm.format(r.irs); $('net').textContent=fm.format(r.net);
  $('pct').textContent=pc.format(r.setAside); $('tot').textContent=fm.format(r.total)+' '+T.r_year;
  var n=[T['vat_'+(r.vat==='exempt'?'exempt':r.vat==='nextyear'?'next':'now')]];
  if($('first').checked) n.push(T.first_note);
  if(r.gap>0) n.push(T.gap_note.replace('{gap}',f2.format(r.gap)));
+ if(r.exempt>0) n.push(T.jovem_note.replace('{amt}',fm.format(r.exempt)).replace('{pct}',pc.format(r.jovemPct)));
  if(r.high) n.push(T.high_note);
  if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
@@ -120,6 +123,7 @@ function run(){
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }
 ['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});
+$('jovem').addEventListener('change',run);
 document.querySelectorAll('input[name=act]').forEach(function(e){e.addEventListener('change',run)});
 run();
 })();

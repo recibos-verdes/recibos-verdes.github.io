@@ -31,6 +31,7 @@ h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:12px 0 10px;color:var(
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
 label{display:block;font-weight:600;margin:0 0 6px}
 input[type=number]{width:100%;font-size:22px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink)}
+select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.opt input{margin-top:4px}
 fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom:4px}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -43,7 +44,6 @@ fieldset{border:0;padding:0;margin:16px 0 0}legend{font-weight:600;margin-bottom
 .card a:not(.btn){color:var(--blue)}.btn{display:inline-block;margin-top:10px;background:var(--yel);color:#0e2a54;font-weight:700;padding:10px 16px;border-radius:10px;text-decoration:none}
 h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Steuerrechner für Selbstständige in Portugal 2026 (recibos verdes)", "description": "Kostenloser Rechner: wie viel Sozialversicherung und IRS Sie als Selbstständiger (recibos verdes) in Portugal 2026 zahlen, mit den neuen IRS-Sätzen vom November 2026.", "url": "https://recibos-verdes.github.io/de/", "inLanguage": "de", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
 </head>
 <body>
 <div class="band" aria-hidden="true"></div>
@@ -61,6 +61,8 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 </fieldset>
 <label class="opt"><input id="first" type="checkbox"> <span>Ich bin in meinen ersten 12 Monaten (noch keine Sozialversicherung)</span></label>
 <label class="opt"><input id="exp" type="checkbox" checked> <span>Ich ordne meine betrieblichen Rechnungen in e-fatura zu (deckt die 15-%-Regel)</span></label>
+<label for="jovem" style="margin-top:14px">IRS Jovem (bis 35 Jahre)</label>
+<select id="jovem"><option value="0">Nicht zutreffend</option><option value="1">Jahr 1 (100 % steuerfrei)</option><option value="2">Jahre 2–4 (75 %)</option><option value="5">Jahre 5–7 (50 %)</option><option value="8">Jahre 8–10 (25 %)</option></select>
 </section>
 
 <section class="card" aria-live="polite">
@@ -76,7 +78,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>Ratgeber</h2>
-<ul><li><a href="nettogehalt/"><b>Nettogehalt-Rechner (Angestellte)</b></a></li><li><a href="ratgeber/sozialversicherung-2026/">Sozialversicherung für Selbstständige (2026)</a></li><li><a href="ratgeber/irs-saetze-2026/">IRS-Sätze 2026: die neue Tabelle vom November</a></li><li><a href="ratgeber/umsatzsteuer-befreiung-15000/">Umsatzsteuerbefreiung: 15.000 € und die Falle bei 18.750 €</a></li><li><a href="ratgeber/wie-viel-zuruecklegen/">Wie viel Sie von jeder Zahlung zurücklegen</a></li><li><a href="ratgeber/steuerabzug-23/">Der 23-%-Steuerabzug und die Befreiung</a></li><li><a href="ratgeber/steuerkalender-2026/">Steuerkalender, Monat für Monat</a></li><li><a href="ratgeber/erstes-jahr/">Ihr erstes Jahr mit recibos verdes</a></li><li><a href="ratgeber/taetigkeit-anmelden/">Tätigkeit anmelden, Schritt für Schritt</a></li><li><a href="ratgeber/recibo-verde-ausstellen/">Einen recibo verde ausstellen</a></li><li><a href="ratgeber/irs-jovem/">IRS Jovem für Selbstständige</a></li><li><a href="ratgeber/anstellung-und-recibos-verdes/">Recibos verdes neben einer Anstellung</a></li><li><a href="ratgeber/haeufige-fehler/">12 teure Fehler, die Sie vermeiden</a></li><li><a href="ratgeber/auslaendische-kunden/">Für ausländische Kunden arbeiten</a></li><li><a href="ratgeber/recibos-verdes-oder-gehalt/">Wie viel Umsatz einem Gehalt entspricht</a></li><li><a href="ratgeber/mindestlohn-2026/">Mindestlohn 2026: 920 € brutto, netto und Visa</a></li></ul>
+<ul><li><a href="ratgeber/sozialversicherung-2026/">Sozialversicherung für Selbstständige (2026)</a></li><li><a href="ratgeber/irs-saetze-2026/">IRS-Sätze 2026: die neue Tabelle vom November</a></li><li><a href="ratgeber/umsatzsteuer-befreiung-15000/">Umsatzsteuerbefreiung: 15.000 € und die Falle bei 18.750 €</a></li><li><a href="ratgeber/wie-viel-zuruecklegen/">Wie viel Sie von jeder Zahlung zurücklegen</a></li><li><a href="ratgeber/steuerabzug-23/">Der 23-%-Steuerabzug und die Befreiung</a></li><li><a href="ratgeber/steuerkalender-2026/">Steuerkalender, Monat für Monat</a></li><li><a href="ratgeber/erstes-jahr/">Ihr erstes Jahr mit recibos verdes</a></li><li><a href="ratgeber/taetigkeit-anmelden/">Tätigkeit anmelden, Schritt für Schritt</a></li><li><a href="ratgeber/recibo-verde-ausstellen/">Einen recibo verde ausstellen</a></li><li><a href="ratgeber/irs-jovem/">IRS Jovem für Selbstständige</a></li><li><a href="ratgeber/anstellung-und-recibos-verdes/">Recibos verdes neben einer Anstellung</a></li><li><a href="ratgeber/haeufige-fehler/">12 teure Fehler, die Sie vermeiden</a></li><li><a href="ratgeber/auslaendische-kunden/">Für ausländische Kunden arbeiten</a></li><li><a href="ratgeber/recibos-verdes-oder-gehalt/">Wie viel Umsatz einem Gehalt entspricht</a></li><li><a href="ratgeber/mindestlohn-2026/">Mindestlohn 2026: 920 € brutto, netto und Visa</a></li></ul>
 </section>
 
 <section class="card book">
@@ -90,7 +92,7 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 
 <section class="card">
 <h2>So wird gerechnet</h2>
-<ul><li>Sozialversicherung: 21,4 % von 70 % Ihrer Dienstleistungseinnahmen, monatlich gezahlt; Minimum 20 €, maximale Bemessungsgrundlage 6.445,56 € im Monat (offizieller Leitfaden 2026). In den ersten 12 Monaten kostenlos.</li><li>IRS: vereinfachte Regelung. 75 % (oder 35 %) Ihres Umsatzes werden besteuert, mit den Sätzen 2026 aus Artikel 68 des IRS-Gesetzbuchs (Gesetzesdekret 212/2026).</li><li>15-%-Regel (Artikel 31): Liegen 15 % Ihres Umsatzes über 4.587,09 € bzw. Ihrer Sozialversicherung, wird die Differenz besteuert, es sei denn, Sie ordnen betriebliche Rechnungen zu.</li><li>Nicht enthalten: persönliche Abzüge (Gesundheit, Bildung, Familie…), die Ihre tatsächliche IRS senken; IRS Jovem; Umsatzsteuer; deutsche oder andere ausländische Steuern.</li></ul>
+<ul><li>Sozialversicherung: 21,4 % von 70 % Ihrer Dienstleistungseinnahmen, monatlich gezahlt; Minimum 20 €, maximale Bemessungsgrundlage 6.445,56 € im Monat (offizieller Leitfaden 2026). In den ersten 12 Monaten kostenlos.</li><li>IRS: vereinfachte Regelung. 75 % (oder 35 %) Ihres Umsatzes werden besteuert, mit den Sätzen 2026 aus Artikel 68 des IRS-Gesetzbuchs (Gesetzesdekret 212/2026).</li><li>15-%-Regel (Artikel 31): Liegen 15 % Ihres Umsatzes über 4.587,09 € bzw. Ihrer Sozialversicherung, wird die Differenz besteuert, es sei denn, Sie ordnen betriebliche Rechnungen zu.</li><li>IRS Jovem (Artikel 12-B): Wenn Sie ein Jahr wählen, sind 100 %, 75 %, 50 % oder 25 % des steuerpflichtigen Einkommens steuerfrei, bis zu 55 × IAS (29.542,15 €) pro Jahr; der steuerfreie Teil zählt weiter für den Steuersatz.</li><li>Nicht enthalten: persönliche Abzüge (Gesundheit, Bildung, Familie…), die Ihre tatsächliche IRS senken; Umsatzsteuer; deutsche oder andere ausländische Steuern.</li></ul>
 <p><small>Allgemeine Informationen, keine Steuerberatung. Rechtsstand Dezember 2026. Prüfen Sie immer die offiziellen Quellen oder fragen Sie einen zertifizierten Buchhalter.</small></p>
 </section>
 <section id="loja" class="card" style="margin-top:24px"><h2>Freelancer Business Toolkit (7 €, auf Englisch)</h2><p>Rechnungen, Einnahmen, Ausgaben, Kunden und ein Dashboard mit dem Betrag, den Sie für Steuern zurücklegen sollten. Excel, Google Sheets und Numbers.</p><p><a class="btn" href="https://payhip.com/b/S7yBH" rel="noopener">Zur Tabelle</a></p></section>
@@ -99,20 +101,21 @@ h2{font-size:19px}ul{padding-left:20px}li{margin:6px 0}small{color:var(--muted)}
 <script src="../calc.js"></script>
 <script>
 (function(){
-var T={"locale": "de-DE", "r_ssm": "pro Monat", "r_year": "pro Jahr", "r_of": "jeder Zahlung", "vat_exempt": "Umsatzsteuer: Unter 15.000 € können Sie befreit sein (Artikel 53 des Umsatzsteuergesetzbuchs), wenn Ihre Kunden in Portugal sitzen und Sie nicht ausführen. Kunden im Ausland: mit einem Buchhalter klären.", "vat_next": "Umsatzsteuer: Mehr als 15.000 € in diesem Jahr bedeutet, dass die Befreiung am 1. Januar des Folgejahres endet (Artikel 58). Planen Sie Ihre Preise jetzt.", "vat_now": "Umsatzsteuer: Über 18.750 € endet die Befreiung sofort, ab der Rechnung, die die Grenze überschreitet (Artikel 58). Sprechen Sie mit einem Buchhalter.", "first_note": "Erste 12 Monate: keine Beiträge, aber sparen Sie trotzdem. Ihre erste IRS-Rechnung kommt im folgenden Sommer.", "gap_note": "Die 15-%-Regel hat {gap} zu Ihrem steuerpflichtigen Einkommen hinzugerechnet, weil keine betrieblichen Ausgaben zugeordnet sind.", "high_note": "Über 80.000 € steuerpflichtigem Einkommen können andere Regeln gelten, die dieser Rechner nicht abdeckt.", "min_note": "Geringes Einkommen: Bei Tätigkeiten nach Artikel 151 kann das Existenzminimum (Artikel 70 des IRS-Gesetzes) Ihre IRS unter etwa 16.600 € im Jahr senken, bis auf null. Die hier gezeigte IRS berücksichtigt das nicht.", "offer": "Jede Zahlung erfassen und diese %s automatisch zurücklegen: <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>Tabelle Freelancer Business Toolkit (auf Englisch), 7 € →</b></a> <small>(NATAL40 = −40% · 31/12)</small>"};
+var T={"locale": "de-DE", "r_ssm": "pro Monat", "r_year": "pro Jahr", "r_of": "jeder Zahlung", "vat_exempt": "Umsatzsteuer: Unter 15.000 € können Sie befreit sein (Artikel 53 des Umsatzsteuergesetzbuchs), wenn Ihre Kunden in Portugal sitzen und Sie nicht ausführen. Kunden im Ausland: mit einem Buchhalter klären.", "vat_next": "Umsatzsteuer: Mehr als 15.000 € in diesem Jahr bedeutet, dass die Befreiung am 1. Januar des Folgejahres endet (Artikel 58). Planen Sie Ihre Preise jetzt.", "vat_now": "Umsatzsteuer: Über 18.750 € endet die Befreiung sofort, ab der Rechnung, die die Grenze überschreitet (Artikel 58). Sprechen Sie mit einem Buchhalter.", "first_note": "Erste 12 Monate: keine Beiträge, aber sparen Sie trotzdem. Ihre erste IRS-Rechnung kommt im folgenden Sommer.", "gap_note": "Die 15-%-Regel hat {gap} zu Ihrem steuerpflichtigen Einkommen hinzugerechnet, weil keine betrieblichen Ausgaben zugeordnet sind.", "high_note": "Über 80.000 € steuerpflichtigem Einkommen können andere Regeln gelten, die dieser Rechner nicht abdeckt.", "min_note": "Geringes Einkommen: Bei Tätigkeiten nach Artikel 151 kann das Existenzminimum (Artikel 70 des IRS-Gesetzes) Ihre IRS unter etwa 16.600 € im Jahr senken, bis auf null. Die hier gezeigte IRS berücksichtigt das nicht.", "jovem_note": "IRS Jovem: {amt} Ihres steuerpflichtigen Einkommens sind steuerfrei ({pct}, höchstens 29.542,15 € pro Jahr). Der steuerfreie Teil zählt weiter für den Steuersatz. Die Option wählen Sie jedes Jahr in der IRS-Erklärung.", "offer": "Jede Zahlung erfassen und diese %s automatisch zurücklegen: <a href=\"https://payhip.com/b/S7yBH\" rel=\"noopener\"><b>Tabelle Freelancer Business Toolkit (auf Englisch), 7 € →</b></a> <small>(NATAL40 = −40% · 31/12)</small>"};
 var fm=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximumFractionDigits:0});
 var f2=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});
 var pc=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
 function $(i){return document.getElementById(i)}
 function run(){
  var act=document.querySelector('input[name=act]:checked').value;
- var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked});
+ var r=calcFreelance({gross:$('gross').value,coef:+act,firstYear:$('first').checked,expensesCovered:$('exp').checked,irsJovem:+$('jovem').value});
  $('ss').textContent=fm.format(r.ssYear); $('ssm').textContent=f2.format(r.ssMonthly)+' '+T.r_ssm;
  $('irs').textContent=fm.format(r.irs); $('net').textContent=fm.format(r.net);
  $('pct').textContent=pc.format(r.setAside); $('tot').textContent=fm.format(r.total)+' '+T.r_year;
  var n=[T['vat_'+(r.vat==='exempt'?'exempt':r.vat==='nextyear'?'next':'now')]];
  if($('first').checked) n.push(T.first_note);
  if(r.gap>0) n.push(T.gap_note.replace('{gap}',f2.format(r.gap)));
+ if(r.exempt>0) n.push(T.jovem_note.replace('{amt}',fm.format(r.exempt)).replace('{pct}',pc.format(r.jovemPct)));
  if(r.high) n.push(T.high_note);
  if(act=='0.75' && +$('gross').value>0 && +$('gross').value<=16600 && r.irs>0) n.push(T.min_note);
  $('notes').innerHTML=n.map(function(t){return '<p class="note"></p>'}).join('');
@@ -120,6 +123,7 @@ function run(){
  var ps=$('notes').querySelectorAll('.note'); n.forEach(function(t,i){ps[i].textContent=t});
 }
 ['gross','first','exp'].forEach(function(i){$(i).addEventListener('input',run)});
+$('jovem').addEventListener('change',run);
 document.querySelectorAll('input[name=act]').forEach(function(e){e.addEventListener('change',run)});
 run();
 })();
