@@ -29,6 +29,9 @@ https://recibos-verdes.github.io/guides/minimum-wage-2026/
 https://recibos-verdes.github.io/guides/freelance-rate-vs-salary/
 https://recibos-verdes.github.io/guides/quarterly-declaration-january-2027/
 https://recibos-verdes.github.io/guides/irs-jovem-calculator/
+https://recibos-verdes.github.io/guides/irs-brackets-2027/
+https://recibos-verdes.github.io/guides/social-security-2027/
+https://recibos-verdes.github.io/guides/recibos-verdes-2027-changes/
 https://recibos-verdes.github.io/guides/take-home-pay-table/
 https://recibos-verdes.github.io/guides/d8-visa-income-after-tax/
 https://recibos-verdes.github.io/pt/guias/seguranca-social-2026/
@@ -55,6 +58,9 @@ https://recibos-verdes.github.io/pt/guias/salario-minimo-2026/
 https://recibos-verdes.github.io/pt/guias/recibos-verdes-ou-salario/
 https://recibos-verdes.github.io/pt/guias/declaracao-trimestral-janeiro-2027/
 https://recibos-verdes.github.io/pt/guias/simulador-irs-jovem/
+https://recibos-verdes.github.io/pt/guias/escaloes-irs-2027/
+https://recibos-verdes.github.io/pt/guias/seguranca-social-2027/
+https://recibos-verdes.github.io/pt/guias/o-que-muda-recibos-verdes-2027/
 https://recibos-verdes.github.io/es/guias/seguridad-social-2026/
 https://recibos-verdes.github.io/es/guias/tipos-irs-2026/
 https://recibos-verdes.github.io/es/guias/exencion-iva-15000/
@@ -70,6 +76,8 @@ https://recibos-verdes.github.io/es/guias/errores-comunes/
 https://recibos-verdes.github.io/es/guias/clientes-extranjeros/
 https://recibos-verdes.github.io/es/guias/recibos-verdes-o-salario/
 https://recibos-verdes.github.io/es/guias/salario-minimo-2026/
+https://recibos-verdes.github.io/es/guias/tramos-irs-2027/
+https://recibos-verdes.github.io/es/guias/seguridad-social-2027/
 https://recibos-verdes.github.io/fr/guides/securite-sociale-2026/
 https://recibos-verdes.github.io/fr/guides/taux-irs-2026/
 https://recibos-verdes.github.io/fr/guides/franchise-tva-15000/
@@ -85,6 +93,8 @@ https://recibos-verdes.github.io/fr/guides/erreurs-courantes/
 https://recibos-verdes.github.io/fr/guides/clients-etrangers/
 https://recibos-verdes.github.io/fr/guides/recibos-verdes-ou-salaire/
 https://recibos-verdes.github.io/fr/guides/salaire-minimum-2026/
+https://recibos-verdes.github.io/fr/guides/tranches-irs-2027/
+https://recibos-verdes.github.io/fr/guides/securite-sociale-2027/
 https://recibos-verdes.github.io/de/ratgeber/sozialversicherung-2026/
 https://recibos-verdes.github.io/de/ratgeber/irs-saetze-2026/
 https://recibos-verdes.github.io/de/ratgeber/umsatzsteuer-befreiung-15000/
@@ -100,6 +110,8 @@ https://recibos-verdes.github.io/de/ratgeber/haeufige-fehler/
 https://recibos-verdes.github.io/de/ratgeber/auslaendische-kunden/
 https://recibos-verdes.github.io/de/ratgeber/recibos-verdes-oder-gehalt/
 https://recibos-verdes.github.io/de/ratgeber/mindestlohn-2026/
+https://recibos-verdes.github.io/de/ratgeber/irs-stufen-2027/
+https://recibos-verdes.github.io/de/ratgeber/sozialversicherung-2027/
 https://recibos-verdes.github.io/it/guide/previdenza-sociale-2026/
 https://recibos-verdes.github.io/it/guide/aliquote-irs-2026/
 https://recibos-verdes.github.io/it/guide/esenzione-iva-15000/
@@ -115,6 +127,8 @@ https://recibos-verdes.github.io/it/guide/errori-comuni/
 https://recibos-verdes.github.io/it/guide/clienti-esteri/
 https://recibos-verdes.github.io/it/guide/recibos-verdes-o-stipendio/
 https://recibos-verdes.github.io/it/guide/salario-minimo-2026/
+https://recibos-verdes.github.io/it/guide/scaglioni-irs-2027/
+https://recibos-verdes.github.io/it/guide/previdenza-sociale-2027/
 https://recibos-verdes.github.io/nl/gidsen/sociale-zekerheid-2026/
 https://recibos-verdes.github.io/nl/gidsen/irs-tarieven-2026/
 https://recibos-verdes.github.io/nl/gidsen/btw-vrijstelling-15000/
@@ -123,6 +137,8 @@ https://recibos-verdes.github.io/nl/gidsen/activiteit-openen/
 https://recibos-verdes.github.io/nl/gidsen/buitenlandse-klanten/
 https://recibos-verdes.github.io/nl/gidsen/recibos-verdes-of-salaris/
 https://recibos-verdes.github.io/nl/gidsen/minimumloon-2026/
+https://recibos-verdes.github.io/nl/gidsen/irs-schijven-2027/
+https://recibos-verdes.github.io/nl/gidsen/sociale-zekerheid-2027/
 https://recibos-verdes.github.io/salary/
 https://recibos-verdes.github.io/pt/salario-liquido/
 https://recibos-verdes.github.io/es/salario-neto/
@@ -140,6 +156,7 @@ https://recibos-verdes.github.io/pt-pt/guias/emprego-e-recibos-verdes/
 https://recibos-verdes.github.io/pt-pt/guias/primeiro-ano/
 https://recibos-verdes.github.io/pt-pt/guias/simulador-irs-jovem/
 https://recibos-verdes.github.io/pt-pt/guias/erros-comuns/
+https://recibos-verdes.github.io/pt-pt/guias/seguranca-social-2027/
 https://recibos-verdes.github.io/pt-pt/guias/recibos-verdes-ou-salario/
 https://recibos-verdes.github.io/pt-pt/guias/seguranca-social-2026/
 https://recibos-verdes.github.io/pt-pt/guias/abrir-atividade/
@@ -150,9 +167,11 @@ https://recibos-verdes.github.io/pt-pt/guias/residencia-fiscal-183-dias/
 https://recibos-verdes.github.io/pt-pt/guias/visto-d7-renda/
 https://recibos-verdes.github.io/pt-pt/guias/seguranca-social-ue-a1/
 https://recibos-verdes.github.io/pt-pt/guias/ifici-novo-rnh/
+https://recibos-verdes.github.io/pt-pt/guias/o-que-muda-recibos-verdes-2027/
 https://recibos-verdes.github.io/pt-pt/guias/visto-nomade-digital-d8/
 https://recibos-verdes.github.io/pt-pt/guias/isencao-iva-15000/
 https://recibos-verdes.github.io/pt-pt/guias/taxas-irs-2026/
 https://recibos-verdes.github.io/pt-pt/guias/calendario-fiscal-2026/
+https://recibos-verdes.github.io/pt-pt/guias/escaloes-irs-2027/
 https://recibos-verdes.github.io/pt-pt/guias/declaracao-trimestral-janeiro-2027/
 https://recibos-verdes.github.io/pt-pt/salario-liquido/
